@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets: this repository never holds keys
+.env
+.env.*
+*.key
+*.pem
+keystore/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
