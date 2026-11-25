@@ -1,0 +1,15 @@
+# Render Blueprint for the Larkmoor Solar mock monitoring API (Outturn chat 3: O57, MA-3a..c).
+# Free plan (MA-3c): spins down after 15 idle minutes; first request then takes up to a minute.
+services:
+  - type: web
+    name: outturn-mock-api
+    runtime: python
+    plan: free
+    region: virginia
+    buildCommand: pip install -r api/requirements.txt
+    startCommand: uvicorn api.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    autoDeployTrigger: commit
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.16
