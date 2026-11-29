@@ -23,38 +23,40 @@ legal or financial information.
 
 ## Not implemented (33)
 
-| Method | Path | SMA summary |
-|---|---|---|
-| GET | `/v1/devices/{deviceId}` | Get device data. [Obsolete] |
-| GET | `/v1/devices/{deviceId}/lean` | Get device data, without the plant model and timezone. Only supported for EnnexOS devices. |
-| GET | `/v1/devices/{deviceId}/relation` | Get device relation data. Only supported for EnnexOS devices. |
-| GET | `/v1/devices/{deviceId}/status` | Get device data and status. |
-| GET | `/v1/devices/{deviceId}/measurements/sets` | Get supported measurement sets of a given device. |
-| GET | `/v1/devices/{deviceId}/measurements/sets/{setType}/{period}` | Get measurements-set for device. |
-| GET | `/v1/devices/{deviceId}/logs` | Get device event logs. |
-| GET | `/v1/plantGroups` | Get plant-group list. |
-| GET | `/v1/plantGroups/{plantGroupId}/plants` | Get plants of plant-group. |
-| GET | `/v1/plantGroups/{plantGroupId}` | Get plant-group data. |
-| GET | `/v1/plantGroups/{plantGroupId}/status` | Get plant-group status. |
-| GET | `/v1/plantGroups/{plantGroupId}/logs` | Get plant-group logs. |
-| GET | `/v1/plants/serviceSearch` | Searches and returns ennexOS plants using native pagination. |
-| GET | `/v1/plants/{plantId}/subPlants` | Get the sub-plants for the requested plant. |
-| GET | `/v1/plants/{plantId}/devices` | Get plant devices. [Obsolete] |
-| GET | `/v1/plants/{plantId}/devices/lean` | Get plant devices, without the plant model and timezone. Only supported for EnnexOS devices. |
-| GET | `/v1/plants/{plantId}/status` | Get plant status. |
-| GET | `/v1/plants/{plantId}/installation` | Get plant installation. |
-| GET | `/v1/plants/{plantId}/stakeholders` | Get plant stakeholders. |
-| GET | `/v1/plants/{plantId}/stakeholders/derived/{userId}` | Get plant stakeholders. |
-| GET | `/v1/plants/{plantId}/configuration` | Get plant configuration. |
-| GET | `/v1/plants/{plantId}/images` | Get plant images. |
-| GET | `/v1/plants/{plantId}/images/{imageId}` | Get plant image. |
-| GET | `/v1/plants/{plantId}/capabilities` | Get plant capabilities. |
-| POST | `/v1/plants/gridControlCheck` | Get the eligible commands for a given plant based on meter, plant or device identifier and chosen commands with additional error information. |
-| GET | `/v1/plants/{plantId}/logs` | Get plant logs. |
-| GET | `/v1/plants/{plantId}/communication` | Get plant communication times. |
-| GET | `/v1/plants/{plantId}/batteryOperationState` | Get plant battery operation state. Currently only of EnnexOs. |
-| GET | `/v1/plants/{plantId}/notifications` |  |
-| GET | `/v1/subPlants/{subPlantId}` | Get sub-plant data. |
-| GET | `/v1/subPlants/{subPlantId}/devices` | Get sub-plant devices. |
-| GET | `/v1/subPlants/{subPlantId}/status` | (Restricted to ) gets sub plant status. |
-| GET | `/v1/subPlants/{subPlantId}/logs` | Get sub-plant logs. |
+Descriptions of these endpoints are in SMA's own published specification (Build 1.48); they are not repeated here.
+
+| Endpoint (method and path) |
+|---|
+| GET `/v1/devices/{deviceId}` (marked obsolete in Build 1.48) |
+| GET `/v1/devices/{deviceId}/lean` |
+| GET `/v1/devices/{deviceId}/relation` |
+| GET `/v1/devices/{deviceId}/status` |
+| GET `/v1/devices/{deviceId}/measurements/sets` |
+| GET `/v1/devices/{deviceId}/measurements/sets/{setType}/{period}` |
+| GET `/v1/devices/{deviceId}/logs` |
+| GET `/v1/plantGroups` |
+| GET `/v1/plantGroups/{plantGroupId}/plants` |
+| GET `/v1/plantGroups/{plantGroupId}` |
+| GET `/v1/plantGroups/{plantGroupId}/status` |
+| GET `/v1/plantGroups/{plantGroupId}/logs` |
+| GET `/v1/plants/serviceSearch` |
+| GET `/v1/plants/{plantId}/subPlants` |
+| GET `/v1/plants/{plantId}/devices` (marked obsolete in Build 1.48) |
+| GET `/v1/plants/{plantId}/devices/lean` |
+| GET `/v1/plants/{plantId}/status` |
+| GET `/v1/plants/{plantId}/installation` |
+| GET `/v1/plants/{plantId}/stakeholders` |
+| GET `/v1/plants/{plantId}/stakeholders/derived/{userId}` |
+| GET `/v1/plants/{plantId}/configuration` |
+| GET `/v1/plants/{plantId}/images` |
+| GET `/v1/plants/{plantId}/images/{imageId}` |
+| GET `/v1/plants/{plantId}/capabilities` |
+| POST `/v1/plants/gridControlCheck` |
+| GET `/v1/plants/{plantId}/logs` |
+| GET `/v1/plants/{plantId}/communication` |
+| GET `/v1/plants/{plantId}/batteryOperationState` |
+| GET `/v1/plants/{plantId}/notifications` |
+| GET `/v1/subPlants/{subPlantId}` |
+| GET `/v1/subPlants/{subPlantId}/devices` |
+| GET `/v1/subPlants/{subPlantId}/status` |
+| GET `/v1/subPlants/{subPlantId}/logs` |
