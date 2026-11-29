@@ -1,0 +1,3 @@
+year,months,year_status,delivered_recorded_mwh,meter_correction_mwh,delivered_mwh,excused_curtailed_mwh,force_majeure_mwh,deemed_delivered_mwh,contract_amount_mwh,period_share,comparison_amount_mwh,adp_pct,threshold_pct,status_vs_threshold,consecutive_years_below,energy_payment_usd,meter_correction_payment_usd,p50_mwh_reference,p90_mwh_reference,meter_undercount_uncorrected_mwh,page_assumptions
+2025,12,complete,12304.953,41.363,12346.316,0.000,0.000,0.000,12885.168,1.000000,12885.168,95.818,85,above,0,676772.44,2274.98,12885.168,12146.104,25.188,R2b
+2026,8,provisional,7948.704,0.000,7948.704,153.152,0.000,153.152,12820.742,0.710353,9107.253,88.960,85,provisional above,0,437178.74,0.00,12820.742,12085.374,0.000,R2a;C-2

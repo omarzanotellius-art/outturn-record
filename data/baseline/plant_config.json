@@ -1,0 +1,86 @@
+{
+  "ac_capacity_kw": 5232.314,
+  "cod": "2025-01-01",
+  "county": "Bibb County, Georgia",
+  "dc_ac_ratio": 1.3059,
+  "dc_capacity_kw": 6832.65,
+  "degradation_pct_per_year": 0.5,
+  "inverters": {
+    "ac_kw_each": 2616.157,
+    "count": 2,
+    "efficiency_scale_to_cec_weighted": 1.01185,
+    "max_dc_input_current_a": 3200.0,
+    "max_dc_input_voltage_v": 1500.0,
+    "model": "Brindle",
+    "mppt_window_v": {
+      "enforced": true,
+      "max_by_ambient_degc": [
+        [
+          35.0,
+          1325.0
+        ],
+        [
+          50.0,
+          1100.0
+        ]
+      ],
+      "min": 880.0
+    }
+  },
+  "losses": {
+    "albedo": 0.2,
+    "dc_wiring_pct_at_stc": 1.5,
+    "iam": "Fresnel, no AR coating",
+    "module_mismatch_pct": 2.0,
+    "module_quality_pct": -0.75,
+    "rear_mismatch_pct": 3.5000000000000004,
+    "rear_shading_pct": 5.0,
+    "soiling_pct": 2.0,
+    "transformer_copper_pct_at_full": 1.0,
+    "transformer_iron_pct": 0.1,
+    "transposition": "Hay-Davies",
+    "uc_w_m2k": 29.0,
+    "uv": 0.0
+  },
+  "modules": {
+    "bifaciality": 0.85,
+    "count": 13530,
+    "model": "Tolven 505 W",
+    "per_string": 33,
+    "pmax_w": 505.0,
+    "strings_per_inverter": 205,
+    "technology": "n-type TOPCon, bifacial",
+    "tolerance_pct": [
+      0.0,
+      3.0
+    ]
+  },
+  "mv_line_design_assumption": {
+    "conductor": "477 kcmil ACSR Hawk",
+    "length_km": 3.218688,
+    "voltage_kv": 12.47
+  },
+  "plant_id": "larkmoor-solar",
+  "plant_name": "Larkmoor Solar",
+  "tracker": {
+    "axis_azimuth_deg": 180.0,
+    "axis_height_m": 1.83,
+    "axis_tilt_deg": 0.0,
+    "backtrack": true,
+    "gcr": 0.3,
+    "max_angle_deg": 55.0,
+    "type": "single-axis, horizontal, N-S axis, astronomical tracking with backtracking"
+  },
+  "transformer": {
+    "count": 1,
+    "kva": 5500.0,
+    "model": "Harnell"
+  },
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "pvlib": "0.16.1",
+    "python": "3.12.16"
+  },
+  "weather_source": "NASA POWER hourly (UTC), 2001-2023, 1 deg x 1 deg"
+}

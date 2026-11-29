@@ -1,0 +1,165 @@
+{
+  "method_label": "Methodology follows PVsyst (Gaussian P50/P90); simulated with pvlib",
+  "nsrdb_cross_check": {
+    "check_file_sha256": "b42c0673a3a7d641e9c3efd7176ef346807431683ba6217688d21a677d77ce9e",
+    "correlation_annual_globinc": 0.9342,
+    "decision": "baseline kept on NASA POWER (O25); difference disclosed (B1 task 7, option A)",
+    "direction": "NASA-based P50 lower than NSRDB (conservative)",
+    "energy_diff_pct_nasa_vs_nsrdb": -4.231,
+    "globhor_diff_pct_nasa_vs_nsrdb": -3.135,
+    "globinc_diff_pct_nasa_vs_nsrdb": -6.72,
+    "nsrdb_p50_mwh": 13522.076,
+    "nsrdb_versions_in_files": "per-file; see data/weather/nsrdb_psm4/manifest.json",
+    "sigma_globinc_pct_nsrdb": 3.877,
+    "source": "NSRDB PSM v4 GOES Aggregated, hourly, 2001-2023 (same model chain)",
+    "timestamp_offset_min": 0
+  },
+  "p50_mwh": 12949.917,
+  "p90_mwh": 12207.14,
+  "per_year": [
+    {
+      "energy_mwh": 12910.972,
+      "globhor_kwh_m2": 1711.059,
+      "globinc_kwh_m2": 2082.926,
+      "year": 2001
+    },
+    {
+      "energy_mwh": 12234.846,
+      "globhor_kwh_m2": 1639.371,
+      "globinc_kwh_m2": 1974.783,
+      "year": 2002
+    },
+    {
+      "energy_mwh": 12202.743,
+      "globhor_kwh_m2": 1608.653,
+      "globinc_kwh_m2": 1940.864,
+      "year": 2003
+    },
+    {
+      "energy_mwh": 12646.89,
+      "globhor_kwh_m2": 1669.175,
+      "globinc_kwh_m2": 2042.481,
+      "year": 2004
+    },
+    {
+      "energy_mwh": 12649.421,
+      "globhor_kwh_m2": 1659.835,
+      "globinc_kwh_m2": 2041.004,
+      "year": 2005
+    },
+    {
+      "energy_mwh": 13236.824,
+      "globhor_kwh_m2": 1733.031,
+      "globinc_kwh_m2": 2148.764,
+      "year": 2006
+    },
+    {
+      "energy_mwh": 13256.687,
+      "globhor_kwh_m2": 1740.332,
+      "globinc_kwh_m2": 2150.937,
+      "year": 2007
+    },
+    {
+      "energy_mwh": 13421.52,
+      "globhor_kwh_m2": 1744.966,
+      "globinc_kwh_m2": 2181.79,
+      "year": 2008
+    },
+    {
+      "energy_mwh": 12277.424,
+      "globhor_kwh_m2": 1617.112,
+      "globinc_kwh_m2": 1968.701,
+      "year": 2009
+    },
+    {
+      "energy_mwh": 14042.352,
+      "globhor_kwh_m2": 1805.356,
+      "globinc_kwh_m2": 2285.806,
+      "year": 2010
+    },
+    {
+      "energy_mwh": 13631.494,
+      "globhor_kwh_m2": 1776.494,
+      "globinc_kwh_m2": 2227.986,
+      "year": 2011
+    },
+    {
+      "energy_mwh": 12936.216,
+      "globhor_kwh_m2": 1706.139,
+      "globinc_kwh_m2": 2098.947,
+      "year": 2012
+    },
+    {
+      "energy_mwh": 12432.625,
+      "globhor_kwh_m2": 1633.463,
+      "globinc_kwh_m2": 2000.017,
+      "year": 2013
+    },
+    {
+      "energy_mwh": 13158.563,
+      "globhor_kwh_m2": 1708.024,
+      "globinc_kwh_m2": 2140.252,
+      "year": 2014
+    },
+    {
+      "energy_mwh": 12290.482,
+      "globhor_kwh_m2": 1631.136,
+      "globinc_kwh_m2": 1988.083,
+      "year": 2015
+    },
+    {
+      "energy_mwh": 13923.852,
+      "globhor_kwh_m2": 1793.585,
+      "globinc_kwh_m2": 2285.365,
+      "year": 2016
+    },
+    {
+      "energy_mwh": 13231.396,
+      "globhor_kwh_m2": 1717.242,
+      "globinc_kwh_m2": 2155.543,
+      "year": 2017
+    },
+    {
+      "energy_mwh": 12710.187,
+      "globhor_kwh_m2": 1662.794,
+      "globinc_kwh_m2": 2057.526,
+      "year": 2018
+    },
+    {
+      "energy_mwh": 13077.525,
+      "globhor_kwh_m2": 1720.312,
+      "globinc_kwh_m2": 2140.602,
+      "year": 2019
+    },
+    {
+      "energy_mwh": 12611.452,
+      "globhor_kwh_m2": 1671.413,
+      "globinc_kwh_m2": 2066.025,
+      "year": 2020
+    },
+    {
+      "energy_mwh": 12774.577,
+      "globhor_kwh_m2": 1678.714,
+      "globinc_kwh_m2": 2079.525,
+      "year": 2021
+    },
+    {
+      "energy_mwh": 13434.506,
+      "globhor_kwh_m2": 1742.75,
+      "globinc_kwh_m2": 2191.084,
+      "year": 2022
+    },
+    {
+      "energy_mwh": 12755.546,
+      "globhor_kwh_m2": 1669.675,
+      "globinc_kwh_m2": 2067.966,
+      "year": 2023
+    }
+  ],
+  "sigma_method": "RMS of annual front-side plane-of-array irradiation (GlobInc) deviations from its mean, % ; weather-only",
+  "sigma_pct": 4.481,
+  "years_used": [
+    2001,
+    2023
+  ]
+}

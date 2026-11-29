@@ -1,0 +1,221 @@
+{
+  "run_file": "20261124T160352Z_claude-haiku-5-5.json",
+  "entries": [
+    {
+      "id": "seller",
+      "ai_status": "found",
+      "ai_value": "Larkmoor Solar LLC, a Delaware limited liability company, wholly owned subsidiary of Aldermont Energy Holdings",
+      "action": "accepted",
+      "final_status": "",
+      "final_value": "",
+      "reason": ""
+    },
+    {
+      "id": "offtaker",
+      "ai_status": "found",
+      "ai_value": "Merrowgate Electric Company, a Georgia corporation and investor-owned electric utility subject to Georgia Public Service Commission regulation (Buyer)",
+      "action": "accepted",
+      "final_status": "",
+      "final_value": "",
+      "reason": ""
+    },
+    {
+      "id": "offtaker_credit_rating",
+      "ai_status": "not_stated",
+      "ai_value": "",
+      "action": "accepted",
+      "final_status": "",
+      "final_value": "",
+      "reason": ""
+    },
+    {
+      "id": "settlement_type",
+      "ai_status": "found",
+      "ai_value": "Physical sale: Seller delivers the Energy and Buyer takes delivery at the Point of Interconnection",
+      "action": "accepted",
+      "final_status": "",
+      "final_value": "",
+      "reason": ""
+    },
+    {
+      "id": "contract_price",
+      "ai_status": "found",
+      "ai_value": "$55.00 per MWh of Monthly Delivered Energy, fixed in nominal dollars",
+      "action": "accepted",
+      "final_status": "",
+      "final_value": "",
+      "reason": ""
+    },
+    {
+      "id": "price_escalator",
+      "ai_status": "found",
+      "ai_value": "none",
+      "action": "accepted",
+      "final_status": "",
+      "final_value": "",
+      "reason": ""
+    },
+    {
+      "id": "environmental_attributes",
+      "ai_status": "found",
+      "ai_value": "Included in the Contract Price; Environmental Attributes transfer to Buyer at the Point of Interconnection at the same time as the Energy; Seller receives no separate payment for them",
+      "action": "accepted",
+      "final_status": "",
+      "final_value": "",
+      "reason": ""
+    },
+    {
+      "id": "rec_registry",
+      "ai_status": "not_stated",
+      "ai_value": "",
+      "action": "accepted",
+      "final_status": "",
+      "final_value": "",
+      "reason": ""
+    },
+    {
+      "id": "term_and_start_date",
+      "ai_status": "found",
+      "ai_value": "Delivery Term of 30 Annual Periods, from January 1, 2025 through December 31, 2054; Term begins on Execution Date (March 12, 2024); Scheduled Commercial Operation Date January 1, 2025",
+      "action": "accepted",
+      "final_status": "",
+      "final_value": "",
+      "reason": ""
+    },
+    {
+      "id": "contracted_capacity",
+      "ai_status": "found",
+      "ai_value": "5,232 kW (AC) Contract Capacity; Interconnection Limit 5,232 kW (AC)",
+      "action": "accepted",
+      "final_status": "",
+      "final_value": "",
+      "reason": ""
+    },
+    {
+      "id": "quantity_structure",
+      "ai_status": "found",
+      "ai_value": "Entire Solar Output of the Facility: Seller sells and Buyer purchases all of the Solar Output from the Commercial Operation Date to the end of the Term",
+      "action": "accepted",
+      "final_status": "",
+      "final_value": "",
+      "reason": ""
+    },
+    {
+      "id": "annual_contract_amounts",
+      "ai_status": "found",
+      "ai_value": "Annual Energy Contract Amount per Exhibit B for Annual Periods 1 to 30 (MWh); P90 estimate column is for information only and not used",
+      "action": "accepted",
+      "final_status": "",
+      "final_value": "",
+      "reason": ""
+    },
+    {
+      "id": "guaranteed_output",
+      "ai_status": "found",
+      "ai_value": "Annual Delivery Percentage (Annual Delivered Energy plus Deemed Delivered Energy, divided by Annual Energy Contract Amount) must be at least 85% for each Annual Period; if below 85%, Seller must deliver a remediation plan within 10 Business Days after Buyer request; two consecutive shortfalls below 85% are an Event of Default; no damages per MWh of shortfall",
+      "action": "accepted",
+      "final_status": "",
+      "final_value": "",
+      "reason": ""
+    },
+    {
+      "id": "excess_delivery_ceiling",
+      "ai_status": "found",
+      "ai_value": "Maximum Energy Contract Amount of 115% of the Annual Energy Contract Amount; delivering above it lets Buyer inspect and is an Event of Default unless Seller demonstrates within 90 Days after year end that the excess did not result from an unapproved Facility modification or from failure to manage output under Prudent Industry Practices",
+      "action": "corrected",
+      "final_status": "ambiguous",
+      "final_value": "",
+      "reason": "The exception turns on Seller showing, to Buyer's reasonable satisfaction, that the excess was not caused by an unapproved modification or poor output management (6.7): a judgment standard with no measurable test."
+    },
+    {
+      "id": "delivery_point",
+      "ai_status": "found",
+      "ai_value": "Point of Interconnection, where Seller's 12.47 kV tie line connects to Buyer's 12.47 kV distribution circuit; title and risk of loss pass to Buyer there",
+      "action": "accepted",
+      "final_status": "",
+      "final_value": "",
+      "reason": ""
+    },
+    {
+      "id": "metering_point",
+      "ai_status": "found",
+      "ai_value": "Buyer-owned revenue meter located at the Point of Interconnection; Buyer installs it and Seller reimburses Buyer's cost of buying and installing it; no loss adjustment",
+      "action": "accepted",
+      "final_status": "",
+      "final_value": "",
+      "reason": ""
+    },
+    {
+      "id": "meter_error_adjustment",
+      "ai_status": "found",
+      "ai_value": "Tolerance of plus or minus 0.5%; if a test shows inaccuracy beyond this, readings are corrected to zero error for the period of inaccuracy if the Parties agree that period, otherwise for one half of the time elapsed since the most recent previous test",
+      "action": "corrected",
+      "final_status": "ambiguous",
+      "final_value": "",
+      "reason": "The correction period depends on whether the Parties can agree when the inaccuracy began (7.5); the contract alone cannot say which period applies to a given error, only the fallback if they fail to agree."
+    },
+    {
+      "id": "curtailment_terms",
+      "ai_status": "found",
+      "ai_value": "Excused Curtailed Energy (Energy not delivered because Buyer, under the Interconnection Agreement, disconnected or limited the Facility, unless caused by Seller) counts as Deemed Delivered Energy toward the Annual Delivery Percentage; Buyer does not pay for it; no limit on hours of curtailment",
+      "action": "accepted",
+      "final_status": "",
+      "final_value": "",
+      "reason": ""
+    },
+    {
+      "id": "curtailed_energy_calculation",
+      "ai_status": "ambiguous",
+      "ai_value": "Quantities of Excused Curtailed Energy and Force Majeure Energy are to be estimated using a methodology to be agreed upon by the Parties; no methodology is set out",
+      "action": "accepted",
+      "final_status": "",
+      "final_value": "",
+      "reason": ""
+    },
+    {
+      "id": "governing_law",
+      "ai_status": "found",
+      "ai_value": "Georgia law; exclusive jurisdiction of the state and federal courts located in the State of Georgia",
+      "action": "accepted",
+      "final_status": "",
+      "final_value": "",
+      "reason": ""
+    },
+    {
+      "id": "credit_support",
+      "ai_status": "found",
+      "ai_value": "Performance Security required only if Seller is not Creditworthy: $6.25 per kW of Contract Capacity, or $32,700, from Execution Date until valid Initial Synchronization Request; $125 per kW, or $654,000, from that request until end of Term. Forms: cash in a Buyer-designated account, a Letter of Credit from a qualifying US bank or branch, or a guaranty from a Creditworthy Affiliate",
+      "action": "accepted",
+      "final_status": "",
+      "final_value": "",
+      "reason": ""
+    },
+    {
+      "id": "assignment_change_of_control",
+      "ai_status": "found",
+      "ai_value": "Seller may collaterally assign to lenders without Buyer consent (13.1); any other assignment needs Buyer's prior written consent on 20 Business Days' request, with assignee assuming obligations and maintaining Performance Security (13.2); Change of Control permitted without consent if Seller gives advance written notice and no reduction of Buyer rights, increase in obligations, release, or change to security, insurance or billing account is required, otherwise treated as an assignment (13.3); non-compliant assignments are void (13.4) and a breach is an Event of Default (10.1(k))",
+      "action": "accepted",
+      "final_status": "",
+      "final_value": "",
+      "reason": ""
+    },
+    {
+      "id": "lender_step_in",
+      "ai_status": "not_stated",
+      "ai_value": "",
+      "action": "accepted",
+      "final_status": "",
+      "final_value": "",
+      "reason": ""
+    },
+    {
+      "id": "early_termination_payment",
+      "ai_status": "found",
+      "ai_value": "If Buyer terminates for a Seller Event of Default, Seller pays all amounts then owed plus Liquidated Termination Damages of $125 per kW of Contract Capacity, or $654,000; Buyer owes no termination payment for any reason, and no payment is due on termination under Section 2.5 or 11.4",
+      "action": "accepted",
+      "final_status": "",
+      "final_value": "",
+      "reason": ""
+    }
+  ]
+}

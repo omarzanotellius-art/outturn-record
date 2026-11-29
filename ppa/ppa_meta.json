@@ -1,0 +1,15 @@
+{
+  "certification_date": "2024-05-21",
+  "execution_date": "2024-03-12",
+  "file": "ppa.pdf",
+  "page_count": 14,
+  "proposed_fields": {
+    "contract_capacity_kw": 5232,
+    "converter": "reportlab 5.1.0 (invariant mode)",
+    "i3_sha256_used_for_exhibit_b": "a08c4277b2447d70a13137bd1bd02861b950d39282e93bed22dbf20c972ed3de",
+    "source_file": "ppa/ppa_source.md",
+    "source_sha256": "f36f6bca2e70edee1a4d5067e0af0bc1c7013f98e966ddec881cbd0337cb9012"
+  },
+  "sha256": "bcf1c3192ead4f1ba6ac7c87cf1c1de1df3fa164f59bf7d4a015518f9f8a28da",
+  "version": "1.1"
+}

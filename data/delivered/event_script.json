@@ -1,0 +1,107 @@
+{
+  "interface": "I6 event_script.json",
+  "version": "1.0",
+  "plant_id": "larkmoor-solar",
+  "decided": "2026-11-24",
+  "conventions": {
+    "times": "UTC; start inclusive, end exclusive; null end = persists (B4-3b)",
+    "energy_unit": "MWh",
+    "order_within_each_hour": [
+      "expected energy: model on actual weather, aged 0.995**n per contract year (B4-3, B4-3a)",
+      "E1 factor on net energy (B4-4b)",
+      "E2 / E3 / E4 plant-state events, each on the E1-reduced value (B4-4c, B4-4d, B4-4e)",
+      "E5 meter error applied to the metered reading only (B4-4g, B4-4i)"
+    ],
+    "date_rule": "Each dated event starts on the first Tuesday on or after the 8th of the middle month of the season given in spec v1.2 (spring = April, summer = July, late 2025 = November), whole UTC days; dates set without looking at the weather or expected energy of those days (B4-4a)",
+    "outcome_rule": "Magnitudes come from their stated basis and are fixed here before I7 is generated; nothing is adjusted after seeing any delivery or ADP result (spec v1.2; brief section 2)"
+  },
+  "events": [
+    {
+      "id": "E1",
+      "type": "underperformance",
+      "start": "2025-01-01T00:00Z",
+      "end": null,
+      "equipment": "whole plant",
+      "magnitude": {"factor": 0.93, "description": "7.0% below expected energy, persisting"},
+      "application": "Every hour from COD: inverter AC energy and point-of-delivery energy (net) x 0.93, applied before the other events",
+      "contract_treatment": "Reduces Monthly Delivered Energy and Annual Delivered Energy; not excused; no deemed delivered energy",
+      "basis": "Spec v1.2 E1; O46 (LBNL median year-one shortfall 6-9% below modeled); D: B4-4b",
+      "disclosure": "From commercial operation the plant delivers 7% less energy than the model expects on the same weather, and the shortfall persists. This is a scripted event in the range reported for new US solar plants; it is not excused under the PPA."
+    },
+    {
+      "id": "E2",
+      "type": "planned_outage",
+      "start": "2025-04-08T00:00Z",
+      "end": "2025-04-10T00:00Z",
+      "equipment": "Harnell transformer (the plant's only transformer)",
+      "magnitude": {"plant_share_offline": 1.0, "hours": 48},
+      "application": "Inverter AC energy and point-of-delivery energy set to 0 in every hour (plant disconnected: no export, no import)",
+      "contract_treatment": "Planned outage; not excused; lost energy is not deemed delivered and is not paid",
+      "basis": "Spec v1.2 E2; B1 (one transformer, so the whole plant); D: B4-4a, B4-4c",
+      "disclosure": "Planned maintenance on the plant's single transformer took the whole plant offline for two days, 8-9 April 2025 (UTC). Under the PPA this is not excused: the energy not produced is neither paid nor counted as delivered."
+    },
+    {
+      "id": "E5",
+      "type": "meter_error",
+      "start": "2025-01-01T00:00Z",
+      "end": "2025-11-11T00:00Z",
+      "equipment": "Revenue meter at the Point of Interconnection (Buyer-owned)",
+      "magnitude": {"error_pct": -0.6, "metered_over_true": 0.994},
+      "application": "Metered point-of-delivery energy = true energy x 0.994 in every hour of the error period; from 2025-11-11T00:00Z the meter reads true. Physical delivery is unchanged",
+      "ground_truth": {
+        "cause": "Meter mis-set at its previous test",
+        "previous_test": "2024-11-04",
+        "test_finding_error": "2025-11-11",
+        "true_error_period": "COD (2025-01-01T00:00Z) to 2025-11-11T00:00Z",
+        "parties_agree_period": false
+      },
+      "contract_treatment": "Error beyond the 0.5% tolerance, so readings are corrected to zero error: for the agreed period if the Parties agree one, otherwise for one half of the time since the previous test (I5 meter_error_adjustment, ambiguous #2). Corrected energy is paid at the contract price",
+      "basis": "Spec v1.2 E5 (optional, first to cut); T13; PPA 7.4-7.5; D: B4-4f, B4-4g, B4-4h, B4-4i",
+      "disclosure": "A meter test on 11 November 2025 found the revenue meter reading 0.6% low. It had been mis-set at its previous test on 4 November 2024, so it under-recorded every hour from commercial operation. The Parties did not agree the period of the error, so the PPA's fallback corrects only half the time since the previous test (9 May - 10 November 2025); the earlier part of the error stays uncorrected."
+    },
+    {
+      "id": "E4",
+      "type": "excused_curtailment",
+      "start": "2026-04-14T00:00Z",
+      "end": "2026-04-17T00:00Z",
+      "equipment": "whole plant (Buyer instruction)",
+      "magnitude": {"curtailment": "full (no export)", "hours": 72},
+      "application": "Inverters stopped on the Buyer's instruction: the real plant model is re-run for these hours with irradiance set to 0 (plant as at night, transformer energized), then aging and E1 apply",
+      "contract_treatment": "Excused Curtailed Energy: counts toward the Annual Delivery Percentage as Deemed Delivered Energy; not paid; no hour cap (T8; I5 curtailment_terms). Estimation method left to agreement (I5 curtailed_energy_calculation, ambiguous #1): see page assumption R2(a)",
+      "basis": "Spec v1.2 E4; T8; D: B4-4a, B4-4e",
+      "disclosure": "The Buyer curtailed the plant fully for three days, 14-16 April 2026 (UTC). Under the PPA the energy not delivered counts toward the annual delivery test but is not paid. The PPA leaves the method for estimating that energy to the Parties; the page states the method it assumes."
+    },
+    {
+      "id": "E3",
+      "type": "forced_outage",
+      "start": "2026-07-14T00:00Z",
+      "end": "2026-08-04T00:00Z",
+      "equipment": "Brindle inverter 2 of 2 (its 205 strings)",
+      "magnitude": {"inverters_out": 1, "inverters_total": 2, "plant_share_offline": 0.5, "hours": 504},
+      "application": "The real plant model is re-run for these hours with one inverter: inverter count 1, transformer iron-loss fraction x2 and copper-loss fraction x0.5 so that both losses stay those of the one shared transformer (checked: iron loss identical to the two-inverter run); then aging and E1 apply",
+      "contract_treatment": "Forced outage; not excused; lost energy is not deemed delivered and is not paid",
+      "basis": "Spec v1.2 E3; D3 (closed 24 Nov 2026, option A); D: B4-4a, B4-4d",
+      "disclosure": "One of the plant's two inverters failed and was out for three weeks, 14 July - 3 August 2026 (UTC), taking half the plant offline. Under the PPA this is not excused: the energy not produced is neither paid nor counted as delivered."
+    }
+  ],
+  "page_assumptions": [
+    {
+      "id": "R2a",
+      "for": "E4; I5 curtailed_energy_calculation (ambiguous #1)",
+      "label": "Page assumption, not the contract's",
+      "method": "Excused Curtailed Energy = sum over curtailed hours of max(0, estimate - delivered); estimate = published expected energy x the plant's ratio of delivered to expected energy over the 30 days before the curtailment, excluding event hours. Force Majeure Energy = 0 (no force-majeure events)",
+      "note": "Because E1 is a flat factor in this simulation, the method recovers the curtailed energy exactly; at a real plant it would carry some error"
+    },
+    {
+      "id": "R2b",
+      "for": "E5; I5 meter_error_adjustment (ambiguous #2)",
+      "label": "Page assumption, not the contract's",
+      "method": "The Parties did not agree a period, so the PPA's fallback applies: readings corrected to zero error for one half of the time since the previous test, i.e. 2025-05-09T00:00Z to 2025-11-11T00:00Z (372 days elapsed, 186 corrected). The energy under-recorded before 2025-05-09 is computed and disclosed, not corrected"
+    }
+  ],
+  "inputs": {
+    "expected_energy_commit": "cb7a705",
+    "expected_run_json_sha256": "89c37f69656a91bfc7376b5c759810eae245174d6e3b1fd99ea2a94a59fed495",
+    "I5_canonical_sha256": "94e39298c0dfc351b62d2ae790106fad9fd41e03884423069a3f49bce4fed08b"
+  }
+}

@@ -1,0 +1,580 @@
+{
+  "problems": [],
+  "proposals": {
+    "annual_contract_amounts": {
+      "citations": [
+        {
+          "clause": "Exhibit B",
+          "page": 13
+        },
+        {
+          "clause": "6.1",
+          "page": 6
+        }
+      ],
+      "rows": [
+        {
+          "label": "1",
+          "value": 12885.168
+        },
+        {
+          "label": "2",
+          "value": 12820.742
+        },
+        {
+          "label": "3",
+          "value": 12756.638
+        },
+        {
+          "label": "4",
+          "value": 12692.855
+        },
+        {
+          "label": "5",
+          "value": 12629.391
+        },
+        {
+          "label": "6",
+          "value": 12566.244
+        },
+        {
+          "label": "7",
+          "value": 12503.413
+        },
+        {
+          "label": "8",
+          "value": 12440.896
+        },
+        {
+          "label": "9",
+          "value": 12378.691
+        },
+        {
+          "label": "10",
+          "value": 12316.798
+        },
+        {
+          "label": "11",
+          "value": 12255.214
+        },
+        {
+          "label": "12",
+          "value": 12193.938
+        },
+        {
+          "label": "13",
+          "value": 12132.968
+        },
+        {
+          "label": "14",
+          "value": 12072.303
+        },
+        {
+          "label": "15",
+          "value": 12011.942
+        },
+        {
+          "label": "16",
+          "value": 11951.882
+        },
+        {
+          "label": "17",
+          "value": 11892.122
+        },
+        {
+          "label": "18",
+          "value": 11832.662
+        },
+        {
+          "label": "19",
+          "value": 11773.498
+        },
+        {
+          "label": "20",
+          "value": 11714.631
+        },
+        {
+          "label": "21",
+          "value": 11656.058
+        },
+        {
+          "label": "22",
+          "value": 11597.778
+        },
+        {
+          "label": "23",
+          "value": 11539.789
+        },
+        {
+          "label": "24",
+          "value": 11482.09
+        },
+        {
+          "label": "25",
+          "value": 11424.679
+        },
+        {
+          "label": "26",
+          "value": 11367.556
+        },
+        {
+          "label": "27",
+          "value": 11310.718
+        },
+        {
+          "label": "28",
+          "value": 11254.165
+        },
+        {
+          "label": "29",
+          "value": 11197.894
+        },
+        {
+          "label": "30",
+          "value": 11141.904
+        }
+      ],
+      "status": "found",
+      "status_note": "Exhibit B states the Annual Energy Contract Amount column; Section 1.2 gives Exhibit B quantities priority.",
+      "unit": "MWh per contract year",
+      "value": "Annual Energy Contract Amount per Exhibit B for Annual Periods 1 to 30 (MWh); P90 estimate column is for information only and not used"
+    },
+    "assignment_change_of_control": {
+      "citations": [
+        {
+          "clause": "13.1",
+          "page": 10
+        },
+        {
+          "clause": "13.2",
+          "page": 10
+        },
+        {
+          "clause": "13.3",
+          "page": 11
+        },
+        {
+          "clause": "13.4",
+          "page": 11
+        },
+        {
+          "clause": "10.1(k)",
+          "page": 9
+        }
+      ],
+      "rows": [],
+      "status": "found",
+      "status_note": "",
+      "unit": "text",
+      "value": "Seller may collaterally assign to lenders without Buyer consent (13.1); any other assignment needs Buyer's prior written consent on 20 Business Days' request, with assignee assuming obligations and maintaining Performance Security (13.2); Change of Control permitted without consent if Seller gives advance written notice and no reduction of Buyer rights, increase in obligations, release, or change to security, insurance or billing account is required, otherwise treated as an assignment (13.3); non-compliant assignments are void (13.4) and a breach is an Event of Default (10.1(k))"
+    },
+    "contract_price": {
+      "citations": [
+        {
+          "clause": "5.3",
+          "page": 6
+        },
+        {
+          "clause": "8.1",
+          "page": 7
+        }
+      ],
+      "rows": [],
+      "status": "found",
+      "status_note": "Stated in USD per MWh; no conversion needed.",
+      "unit": "USD/MWh",
+      "value": "$55.00 per MWh of Monthly Delivered Energy, fixed in nominal dollars"
+    },
+    "contracted_capacity": {
+      "citations": [
+        {
+          "clause": "Definitions: Contract Capacity",
+          "page": 2
+        },
+        {
+          "clause": "Definitions: Interconnection Limit",
+          "page": 3
+        },
+        {
+          "clause": "Exhibit A",
+          "page": 12
+        }
+      ],
+      "rows": [],
+      "status": "found",
+      "status_note": "",
+      "unit": "kW (AC)",
+      "value": "5,232 kW (AC) Contract Capacity; Interconnection Limit 5,232 kW (AC)"
+    },
+    "credit_support": {
+      "citations": [
+        {
+          "clause": "9.1",
+          "page": 8
+        },
+        {
+          "clause": "9.2",
+          "page": 8
+        },
+        {
+          "clause": "9.3",
+          "page": 8
+        },
+        {
+          "clause": "9.4",
+          "page": 8
+        },
+        {
+          "clause": "Exhibit C",
+          "page": 14
+        }
+      ],
+      "rows": [],
+      "status": "found",
+      "status_note": "Posting timing and restoration rules are in Sections 9.4 and 9.5.",
+      "unit": "USD by period",
+      "value": "Performance Security required only if Seller is not Creditworthy: $6.25 per kW of Contract Capacity, or $32,700, from Execution Date until valid Initial Synchronization Request; $125 per kW, or $654,000, from that request until end of Term. Forms: cash in a Buyer-designated account, a Letter of Credit from a qualifying US bank or branch, or a guaranty from a Creditworthy Affiliate"
+    },
+    "curtailed_energy_calculation": {
+      "citations": [
+        {
+          "clause": "6.6",
+          "page": 7
+        },
+        {
+          "clause": "Definitions: Excused Curtailed Energy",
+          "page": 3
+        }
+      ],
+      "rows": [],
+      "status": "ambiguous",
+      "status_note": "The method is left for later agreement between the Parties and is not specified in the document.",
+      "unit": "method",
+      "value": "Quantities of Excused Curtailed Energy and Force Majeure Energy are to be estimated using a methodology to be agreed upon by the Parties; no methodology is set out"
+    },
+    "curtailment_terms": {
+      "citations": [
+        {
+          "clause": "Definitions: Excused Curtailed Energy",
+          "page": 3
+        },
+        {
+          "clause": "6.5",
+          "page": 6
+        },
+        {
+          "clause": "6.5",
+          "page": 7
+        }
+      ],
+      "rows": [],
+      "status": "found",
+      "status_note": "",
+      "unit": "text",
+      "value": "Excused Curtailed Energy (Energy not delivered because Buyer, under the Interconnection Agreement, disconnected or limited the Facility, unless caused by Seller) counts as Deemed Delivered Energy toward the Annual Delivery Percentage; Buyer does not pay for it; no limit on hours of curtailment"
+    },
+    "delivery_point": {
+      "citations": [
+        {
+          "clause": "5.2",
+          "page": 6
+        },
+        {
+          "clause": "Exhibit A - Point of Interconnection",
+          "page": 12
+        }
+      ],
+      "rows": [],
+      "status": "found",
+      "status_note": "",
+      "unit": "text",
+      "value": "Point of Interconnection, where Seller's 12.47 kV tie line connects to Buyer's 12.47 kV distribution circuit; title and risk of loss pass to Buyer there"
+    },
+    "early_termination_payment": {
+      "citations": [
+        {
+          "clause": "10.3",
+          "page": 9
+        },
+        {
+          "clause": "10.4",
+          "page": 9
+        },
+        {
+          "clause": "10.5",
+          "page": 10
+        }
+      ],
+      "rows": [],
+      "status": "found",
+      "status_note": "Buyer may apply Performance Security toward the Liquidated Termination Damages.",
+      "unit": "USD",
+      "value": "If Buyer terminates for a Seller Event of Default, Seller pays all amounts then owed plus Liquidated Termination Damages of $125 per kW of Contract Capacity, or $654,000; Buyer owes no termination payment for any reason, and no payment is due on termination under Section 2.5 or 11.4"
+    },
+    "environmental_attributes": {
+      "citations": [
+        {
+          "clause": "5.4",
+          "page": 6
+        },
+        {
+          "clause": "5.5",
+          "page": 6
+        },
+        {
+          "clause": "Definitions: Environmental Attributes",
+          "page": 3
+        }
+      ],
+      "rows": [],
+      "status": "found",
+      "status_note": "",
+      "unit": "text",
+      "value": "Included in the Contract Price; Environmental Attributes transfer to Buyer at the Point of Interconnection at the same time as the Energy; Seller receives no separate payment for them"
+    },
+    "excess_delivery_ceiling": {
+      "citations": [
+        {
+          "clause": "Definitions: Maximum Energy Contract Amount",
+          "page": 3
+        },
+        {
+          "clause": "6.7",
+          "page": 7
+        },
+        {
+          "clause": "10.1(e)",
+          "page": 9
+        }
+      ],
+      "rows": [],
+      "status": "found",
+      "status_note": "",
+      "unit": "% of contract amount",
+      "value": "Maximum Energy Contract Amount of 115% of the Annual Energy Contract Amount; delivering above it lets Buyer inspect and is an Event of Default unless Seller demonstrates within 90 Days after year end that the excess did not result from an unapproved Facility modification or from failure to manage output under Prudent Industry Practices"
+    },
+    "governing_law": {
+      "citations": [
+        {
+          "clause": "14.1",
+          "page": 11
+        },
+        {
+          "clause": "14.2",
+          "page": 11
+        }
+      ],
+      "rows": [],
+      "status": "found",
+      "status_note": "",
+      "unit": "jurisdiction",
+      "value": "Georgia law; exclusive jurisdiction of the state and federal courts located in the State of Georgia"
+    },
+    "guaranteed_output": {
+      "citations": [
+        {
+          "clause": "6.2",
+          "page": 6
+        },
+        {
+          "clause": "6.3",
+          "page": 6
+        },
+        {
+          "clause": "6.4",
+          "page": 6
+        },
+        {
+          "clause": "6.8",
+          "page": 7
+        },
+        {
+          "clause": "10.1(d)",
+          "page": 9
+        }
+      ],
+      "rows": [],
+      "status": "found",
+      "status_note": "",
+      "unit": "% of contract amount",
+      "value": "Annual Delivery Percentage (Annual Delivered Energy plus Deemed Delivered Energy, divided by Annual Energy Contract Amount) must be at least 85% for each Annual Period; if below 85%, Seller must deliver a remediation plan within 10 Business Days after Buyer request; two consecutive shortfalls below 85% are an Event of Default; no damages per MWh of shortfall"
+    },
+    "lender_step_in": {
+      "citations": [],
+      "rows": [],
+      "status": "not_stated",
+      "status_note": "Searched Article 13 and Article 10; only a collateral assignment to lenders (Section 13.1) is provided for, with no step-in, cure or pre-termination notice rights for lenders.",
+      "unit": "text",
+      "value": ""
+    },
+    "meter_error_adjustment": {
+      "citations": [
+        {
+          "clause": "7.4",
+          "page": 7
+        },
+        {
+          "clause": "7.5",
+          "page": 7
+        }
+      ],
+      "rows": [],
+      "status": "found",
+      "status_note": "Seller pays for a requested additional test only if the meter is accurate within the tolerance.",
+      "unit": "% threshold; period",
+      "value": "Tolerance of plus or minus 0.5%; if a test shows inaccuracy beyond this, readings are corrected to zero error for the period of inaccuracy if the Parties agree that period, otherwise for one half of the time elapsed since the most recent previous test"
+    },
+    "metering_point": {
+      "citations": [
+        {
+          "clause": "7.1",
+          "page": 7
+        },
+        {
+          "clause": "7.2",
+          "page": 7
+        },
+        {
+          "clause": "Exhibit A - Metering",
+          "page": 12
+        }
+      ],
+      "rows": [],
+      "status": "found",
+      "status_note": "",
+      "unit": "text",
+      "value": "Buyer-owned revenue meter located at the Point of Interconnection; Buyer installs it and Seller reimburses Buyer's cost of buying and installing it; no loss adjustment"
+    },
+    "offtaker": {
+      "citations": [
+        {
+          "clause": "Parties (preamble)",
+          "page": 2
+        }
+      ],
+      "rows": [],
+      "status": "found",
+      "status_note": "",
+      "unit": "text",
+      "value": "Merrowgate Electric Company, a Georgia corporation and investor-owned electric utility subject to Georgia Public Service Commission regulation (Buyer)"
+    },
+    "offtaker_credit_rating": {
+      "citations": [],
+      "rows": [],
+      "status": "not_stated",
+      "status_note": "Searched for any rating of Buyer; the only rating tests (Creditworthy definition, Section 9.3(b)) apply to Seller, a guarantor or a bank, not Buyer.",
+      "unit": "text",
+      "value": ""
+    },
+    "price_escalator": {
+      "citations": [
+        {
+          "clause": "5.3",
+          "page": 6
+        },
+        {
+          "clause": "12.1",
+          "page": 10
+        }
+      ],
+      "rows": [],
+      "status": "found",
+      "status_note": "Price is not subject to escalation, indexation or other adjustment; change in law does not change the price.",
+      "unit": "%/yr",
+      "value": "none"
+    },
+    "quantity_structure": {
+      "citations": [
+        {
+          "clause": "5.1",
+          "page": 6
+        },
+        {
+          "clause": "Definitions: Solar Output",
+          "page": 3
+        }
+      ],
+      "rows": [],
+      "status": "found",
+      "status_note": "",
+      "unit": "text",
+      "value": "Entire Solar Output of the Facility: Seller sells and Buyer purchases all of the Solar Output from the Commercial Operation Date to the end of the Term"
+    },
+    "rec_registry": {
+      "citations": [],
+      "rows": [],
+      "status": "not_stated",
+      "status_note": "Searched the definitions (REC, Environmental Attributes) and Article 5; no tracking system or registry is named.",
+      "unit": "text",
+      "value": ""
+    },
+    "seller": {
+      "citations": [
+        {
+          "clause": "Parties (preamble)",
+          "page": 2
+        },
+        {
+          "clause": "Exhibit A - Seller",
+          "page": 12
+        }
+      ],
+      "rows": [],
+      "status": "found",
+      "status_note": "",
+      "unit": "text",
+      "value": "Larkmoor Solar LLC, a Delaware limited liability company, wholly owned subsidiary of Aldermont Energy Holdings"
+    },
+    "settlement_type": {
+      "citations": [
+        {
+          "clause": "5.1",
+          "page": 6
+        }
+      ],
+      "rows": [],
+      "status": "found",
+      "status_note": "",
+      "unit": "text",
+      "value": "Physical sale: Seller delivers the Energy and Buyer takes delivery at the Point of Interconnection"
+    },
+    "term_and_start_date": {
+      "citations": [
+        {
+          "clause": "Definitions: Delivery Term; Scheduled Commercial Operation Date",
+          "page": 3
+        },
+        {
+          "clause": "2.2",
+          "page": 4
+        },
+        {
+          "clause": "2.3",
+          "page": 4
+        }
+      ],
+      "rows": [],
+      "status": "found",
+      "status_note": "If the Commercial Operation Date falls after January 1, 2025, the Delivery Term is not extended and the first Annual Energy Contract Amount is reduced pro rata.",
+      "unit": "years; dates",
+      "value": "Delivery Term of 30 Annual Periods, from January 1, 2025 through December 31, 2054; Term begins on Execution Date (March 12, 2024); Scheduled Commercial Operation Date January 1, 2025"
+    }
+  },
+  "run": {
+    "cost_usd": 0.007848,
+    "fields_version": "1.0",
+    "finished_utc": "2026-11-24T16:03:52+00:00",
+    "message_id": "msg_011ChN32ZK6hQb8MQ9FdSLsT",
+    "model": "claude-haiku-5-5",
+    "model_requested": "claude-haiku-5-5",
+    "pdf_sha256": "bcf1c3192ead4f1ba6ac7c87cf1c1de1df3fa164f59bf7d4a015518f9f8a28da",
+    "prompt_version": "v1",
+    "sdk": "anthropic 2.7.0",
+    "started_utc": "2026-11-24T16:03:23+00:00",
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 40061,
+      "output_tokens": 7683
+    }
+  }
+}
