@@ -1,0 +1,2037 @@
+{
+ "chain": {
+  "anchoring_address": "0x036927893a7517b3C6c116427075Ed4DC84f4001",
+  "chain_id": 80002,
+  "explorer": "https://amoy.polygonscan.com",
+  "label": "OUTTURN-I9-v1",
+  "name": "Polygon Amoy (testnet)"
+ },
+ "created_utc": "2026-11-29T02:55:34Z",
+ "format": "outturn-anchor-manifest/1",
+ "leaves": [
+  {
+   "id": "file:data/baseline/baseline.json",
+   "salt": "51de64ad25c1db614af257943a2147445169017c473efc9f2f3479f43192d5a5",
+   "sha256": "8bbfdaff4434521421fe16d8c36adf33b8aee68a225ee0b5624d0ff86cc29d12",
+   "source": "data/baseline/baseline.json",
+   "type": "file"
+  },
+  {
+   "id": "file:data/baseline/contract_schedule.csv",
+   "salt": "9738468a17bafdf1905214cf52e7e9433a950a35a8a14e0e4ad2240f07698980",
+   "sha256": "a08c4277b2447d70a13137bd1bd02861b950d39282e93bed22dbf20c972ed3de",
+   "source": "data/baseline/contract_schedule.csv",
+   "type": "file"
+  },
+  {
+   "id": "file:data/baseline/plant_config.json",
+   "salt": "cd67ddd547da7a36b13803014c0cd35e78b2e9e7b7dca2517e5dfa613c8e1c0f",
+   "sha256": "085483bf9d35e25feb1143044fb93a0bbf2ea0874549fddc6bfa4cfa37ac0249",
+   "source": "data/baseline/plant_config.json",
+   "type": "file"
+  },
+  {
+   "id": "file:data/delivered/event_script.json",
+   "salt": "6a857358ed197940ac432b9dc34de0c354508075c7e24cb68869b297ff2610ec",
+   "sha256": "1c37059952a58f5c35c219754f280281ba4160edf9e682fff513f613506575e5",
+   "source": "data/delivered/event_script.json",
+   "type": "file"
+  },
+  {
+   "id": "file:data/delivered/hourly/delivered_2025-01.csv",
+   "salt": "8debfe437ce5939055240f5a32800920411a4e932f80ea3c863db66131ca1ffd",
+   "sha256": "804a2f26d1fcf23a85b6143ef056a6f28e22f3a7c24ddc2daace920ece7368f5",
+   "source": "data/delivered/hourly/delivered_2025-01.csv",
+   "type": "file"
+  },
+  {
+   "id": "file:data/delivered/hourly/delivered_2025-02.csv",
+   "salt": "c5c568430ab1b98a488239e4d32cb37bfba227a73718f6aa041b9396e5ded9b0",
+   "sha256": "dd3daef2b5c9367a2e4c13792e6c43d17dda848dd012927453ff5d1bf2950704",
+   "source": "data/delivered/hourly/delivered_2025-02.csv",
+   "type": "file"
+  },
+  {
+   "id": "file:data/delivered/hourly/delivered_2025-03.csv",
+   "salt": "22be4988f65699d0a7c8e7b9fa73aa4b0f0c02c76f8613edeb5dd3e87087b7eb",
+   "sha256": "787176a1f054d3539e7f4ff80f8a1c536f06f6dc33b2348e6c6849ab0841d8e3",
+   "source": "data/delivered/hourly/delivered_2025-03.csv",
+   "type": "file"
+  },
+  {
+   "id": "file:data/delivered/hourly/delivered_2025-04.csv",
+   "salt": "14f6a3c44f24c7a1a6724c51d2965e9f5848d6c3ba40166a0182f8db36b3d155",
+   "sha256": "51e4fdea6b8bccc0b099cf0dd747bfab9220e826e3e66a70cd26ad393449d654",
+   "source": "data/delivered/hourly/delivered_2025-04.csv",
+   "type": "file"
+  },
+  {
+   "id": "file:data/delivered/hourly/delivered_2025-05.csv",
+   "salt": "b0a78f1e4ee52a63886de0a882868d23314f9c2bc106198e4b2df40d17971c03",
+   "sha256": "eba5740c34e9a1c1b885224552e319fd6afc3c180a23f5afd8654e76964a2bae",
+   "source": "data/delivered/hourly/delivered_2025-05.csv",
+   "type": "file"
+  },
+  {
+   "id": "file:data/delivered/hourly/delivered_2025-06.csv",
+   "salt": "3bca5d7b08469d75cbecebefb15a39c4d21b8e81b33ed5d853d604643185f917",
+   "sha256": "82c65ba438dceac3fb57346b5bec183bdd9a8831d8438e30eb0499b99d33693c",
+   "source": "data/delivered/hourly/delivered_2025-06.csv",
+   "type": "file"
+  },
+  {
+   "id": "file:data/delivered/hourly/delivered_2025-07.csv",
+   "salt": "801d2385930dfc0349578367452de38c1fd9a3b7e6d0742e2e75188dd0f1a760",
+   "sha256": "063d5f3558d6d3dc41b67cbe97e23c15a57138ac9278e1bdd8d287c634a95d1f",
+   "source": "data/delivered/hourly/delivered_2025-07.csv",
+   "type": "file"
+  },
+  {
+   "id": "file:data/delivered/hourly/delivered_2025-08.csv",
+   "salt": "d29eb8d8f1eba3c1e3703743d8f2f6485b880bc4119d76da035e36fd7f71cb12",
+   "sha256": "c370c59eed9ba2f6f432272ab5a137e726537bbfb0bd85e0f5ae0744556c2410",
+   "source": "data/delivered/hourly/delivered_2025-08.csv",
+   "type": "file"
+  },
+  {
+   "id": "file:data/delivered/hourly/delivered_2025-09.csv",
+   "salt": "3d9d737a368ddc0459d29f70288ec984250b98f1c7d5906c79b815a0d256ea93",
+   "sha256": "e1f25fef5b61d38edf902acd55d09325278aeb8a4f047a79f2f5e10041c5fb9a",
+   "source": "data/delivered/hourly/delivered_2025-09.csv",
+   "type": "file"
+  },
+  {
+   "id": "file:data/delivered/hourly/delivered_2025-10.csv",
+   "salt": "56552e36ef9c27efd8d63c2cbd4bed92b003e0737bc1faf408c528dc3b2d6a3c",
+   "sha256": "8211371ef8d3c3d77f9a2a2ceff489c810e04ab53b3d6cee159914d07f077a5b",
+   "source": "data/delivered/hourly/delivered_2025-10.csv",
+   "type": "file"
+  },
+  {
+   "id": "file:data/delivered/hourly/delivered_2025-11.csv",
+   "salt": "1085d012c30975a350e4397551d6f8e1b1e37e4d3f7d8d9da7263361f1ab3a86",
+   "sha256": "5d2dd8ee43f2ddedeb2726c65b28a4d277bc67b8095f9fbcaf61216db9bd46f1",
+   "source": "data/delivered/hourly/delivered_2025-11.csv",
+   "type": "file"
+  },
+  {
+   "id": "file:data/delivered/hourly/delivered_2025-12.csv",
+   "salt": "999fd1c1fd4a89f07bec9fa178162733674b6188835ec46c5b5ae692080ec571",
+   "sha256": "654dfc459fe56d705995e7bcd66f3156bbcdc512142bcb204b0465d53dcb66a6",
+   "source": "data/delivered/hourly/delivered_2025-12.csv",
+   "type": "file"
+  },
+  {
+   "id": "file:data/delivered/hourly/delivered_2026-01.csv",
+   "salt": "feca6d8e1aa3e6abb75c40659d8b21a143c22e899af229acf631cec196c054eb",
+   "sha256": "fa2cac27c76900e7245081e37b7ecb7a2d926a53c7e05c0b36e6b5d398537564",
+   "source": "data/delivered/hourly/delivered_2026-01.csv",
+   "type": "file"
+  },
+  {
+   "id": "file:data/delivered/hourly/delivered_2026-02.csv",
+   "salt": "ba941475b3b8903480f02b4b3f2e4040a0ae8cade526ae1b1e9a79a631bdd438",
+   "sha256": "9c740ee4ea23b7eeccb02e7137505f086f8c319e4728d38e0e23f3f8c060b932",
+   "source": "data/delivered/hourly/delivered_2026-02.csv",
+   "type": "file"
+  },
+  {
+   "id": "file:data/delivered/hourly/delivered_2026-03.csv",
+   "salt": "a9f651c762b255e873e6fb1a186813d6ced59bdcec3271bdb3c18fbc4d46cf04",
+   "sha256": "8cce25567a1b0ddb9151bb1169aa179f6c02a6b7254f6a60d04634c498196919",
+   "source": "data/delivered/hourly/delivered_2026-03.csv",
+   "type": "file"
+  },
+  {
+   "id": "file:data/delivered/hourly/delivered_2026-04.csv",
+   "salt": "b3bc916d431232b5744d4140adc9e349350fd26bbc95fc706b02b7b045a38b3f",
+   "sha256": "55ff1328b3ed6537a8dac21cb039abec0e9f837fad15d2a82b9b15ec32426896",
+   "source": "data/delivered/hourly/delivered_2026-04.csv",
+   "type": "file"
+  },
+  {
+   "id": "file:data/delivered/hourly/delivered_2026-05.csv",
+   "salt": "d9bae178de3d65cc49657ec480343821c9f90936663dc8124f99f0fc930274f5",
+   "sha256": "dbeba5c6dd6c775225ae75e6ceaea45f3e8181d7c794616de1ba850dd8761de6",
+   "source": "data/delivered/hourly/delivered_2026-05.csv",
+   "type": "file"
+  },
+  {
+   "id": "file:data/delivered/hourly/delivered_2026-06.csv",
+   "salt": "45d109a98532ab54ee435e7433e7a06cef5450c38a618a66dd0f6f2b5704e928",
+   "sha256": "03c8236528e4073b8138525c18f87d035e3e0e8ce3559e7f59c1d1fcb8eb802e",
+   "source": "data/delivered/hourly/delivered_2026-06.csv",
+   "type": "file"
+  },
+  {
+   "id": "file:data/delivered/hourly/delivered_2026-07.csv",
+   "salt": "9abedc7fcd90e8c06602b747ecebf727bca29efd9f00a12c2023edaaf8b3a44e",
+   "sha256": "5118d3a41a70abc245c9f10b3d2ccef05e55a33ffd981e2e459b38d250d93ea5",
+   "source": "data/delivered/hourly/delivered_2026-07.csv",
+   "type": "file"
+  },
+  {
+   "id": "file:data/delivered/hourly/delivered_2026-08.csv",
+   "salt": "00d1dc3dcb8194c10b3fa6662f8cb975ed9094d27fde84f2f7d6ed7e2de2768a",
+   "sha256": "d4fc4c278f013301da827b23ef5d17b69e7b7649add5d93fffd5bc7b48a2fd17",
+   "source": "data/delivered/hourly/delivered_2026-08.csv",
+   "type": "file"
+  },
+  {
+   "id": "file:ppa/ppa.pdf",
+   "salt": "fdf130a9a5ba1079e0ae3c685916bf264fc13e3593a00da372bd569cfebb8a25",
+   "sha256": "bcf1c3192ead4f1ba6ac7c87cf1c1de1df3fa164f59bf7d4a015518f9f8a28da",
+   "source": "ppa/ppa.pdf",
+   "type": "file"
+  },
+  {
+   "id": "file:ppa/ppa_meta.json",
+   "salt": "1b4eba22b262ccd17abf860cd9dc0031121fc5f66a5b36c9ac5c26c61edc9407",
+   "sha256": "daf8963c48cfd6e4d40e07c3b91cb634e5096e0e21c19f5aee81d6ae2ff0adec",
+   "source": "ppa/ppa_meta.json",
+   "type": "file"
+  },
+  {
+   "id": "file:review/review_20261124T160352Z_claude-haiku-5-5.json",
+   "salt": "8a4247daff7532e0f846446e881f930f90f6796382043511e0c198de667bbd41",
+   "sha256": "a72ad439a90df5a5666ea5568cdaef1739370b621f09ac98cfc22bb1b8dd51dd",
+   "source": "review/review_20261124T160352Z_claude-haiku-5-5.json",
+   "type": "file"
+  },
+  {
+   "id": "file:runs/20261124T160352Z_claude-haiku-5-5.json",
+   "salt": "fccee7e692642cf14f21a4fea6615432af93c8dcfe5c6a937daf88b088bc1cc4",
+   "sha256": "b6be146dae97eda9f9ac023baec3831e2478ad18f2b11f2c44d5881946f79f55",
+   "source": "runs/20261124T160352Z_claude-haiku-5-5.json",
+   "type": "file"
+  },
+  {
+   "content": {
+    "citation": [
+     {
+      "clause": "Exhibit B",
+      "page": 13
+     },
+     {
+      "clause": "6.1",
+      "page": 6
+     }
+    ],
+    "final_status": "found",
+    "final_value": "Annual Energy Contract Amount per Exhibit B for Annual Periods 1 to 30 (MWh); P90 estimate column is for information only and not used",
+    "group": "Volume terms",
+    "id": "annual_contract_amounts",
+    "level": 2,
+    "proposed_rows": [
+     {
+      "label": "1",
+      "value": 12885.168
+     },
+     {
+      "label": "2",
+      "value": 12820.742
+     },
+     {
+      "label": "3",
+      "value": 12756.638
+     },
+     {
+      "label": "4",
+      "value": 12692.855
+     },
+     {
+      "label": "5",
+      "value": 12629.391
+     },
+     {
+      "label": "6",
+      "value": 12566.244
+     },
+     {
+      "label": "7",
+      "value": 12503.413
+     },
+     {
+      "label": "8",
+      "value": 12440.896
+     },
+     {
+      "label": "9",
+      "value": 12378.691
+     },
+     {
+      "label": "10",
+      "value": 12316.798
+     },
+     {
+      "label": "11",
+      "value": 12255.214
+     },
+     {
+      "label": "12",
+      "value": 12193.938
+     },
+     {
+      "label": "13",
+      "value": 12132.968
+     },
+     {
+      "label": "14",
+      "value": 12072.303
+     },
+     {
+      "label": "15",
+      "value": 12011.942
+     },
+     {
+      "label": "16",
+      "value": 11951.882
+     },
+     {
+      "label": "17",
+      "value": 11892.122
+     },
+     {
+      "label": "18",
+      "value": 11832.662
+     },
+     {
+      "label": "19",
+      "value": 11773.498
+     },
+     {
+      "label": "20",
+      "value": 11714.631
+     },
+     {
+      "label": "21",
+      "value": 11656.058
+     },
+     {
+      "label": "22",
+      "value": 11597.778
+     },
+     {
+      "label": "23",
+      "value": 11539.789
+     },
+     {
+      "label": "24",
+      "value": 11482.09
+     },
+     {
+      "label": "25",
+      "value": 11424.679
+     },
+     {
+      "label": "26",
+      "value": 11367.556
+     },
+     {
+      "label": "27",
+      "value": 11310.718
+     },
+     {
+      "label": "28",
+      "value": 11254.165
+     },
+     {
+      "label": "29",
+      "value": 11197.894
+     },
+     {
+      "label": "30",
+      "value": 11141.904
+     }
+    ],
+    "proposed_value": "Annual Energy Contract Amount per Exhibit B for Annual Periods 1 to 30 (MWh); P90 estimate column is for information only and not used",
+    "reason": "",
+    "reviewer_action": "accepted",
+    "status": "found",
+    "status_note": "Exhibit B states the Annual Energy Contract Amount column; Section 1.2 gives Exhibit B quantities priority.",
+    "unit": "MWh per contract year"
+   },
+   "id": "i5:field:annual_contract_amounts",
+   "key": "annual_contract_amounts",
+   "salt": "7fc04dcaeee3e4aba85921699bd45463dbca651e0020af7dd15f314df1554717",
+   "sha256": "18240496de7499ad9841fe551257e6350e8e8ff76aa01dfb8ac85a17e993bc86",
+   "source": "extraction_record.json",
+   "type": "json_field"
+  },
+  {
+   "content": {
+    "citation": [
+     {
+      "clause": "13.1",
+      "page": 10
+     },
+     {
+      "clause": "13.2",
+      "page": 10
+     },
+     {
+      "clause": "13.3",
+      "page": 11
+     },
+     {
+      "clause": "13.4",
+      "page": 11
+     },
+     {
+      "clause": "10.1(k)",
+      "page": 9
+     }
+    ],
+    "final_status": "found",
+    "final_value": "Seller may collaterally assign to lenders without Buyer consent (13.1); any other assignment needs Buyer's prior written consent on 20 Business Days' request, with assignee assuming obligations and maintaining Performance Security (13.2); Change of Control permitted without consent if Seller gives advance written notice and no reduction of Buyer rights, increase in obligations, release, or change to security, insurance or billing account is required, otherwise treated as an assignment (13.3); non-compliant assignments are void (13.4) and a breach is an Event of Default (10.1(k))",
+    "group": "Counterparty terms",
+    "id": "assignment_change_of_control",
+    "level": 3,
+    "proposed_rows": [],
+    "proposed_value": "Seller may collaterally assign to lenders without Buyer consent (13.1); any other assignment needs Buyer's prior written consent on 20 Business Days' request, with assignee assuming obligations and maintaining Performance Security (13.2); Change of Control permitted without consent if Seller gives advance written notice and no reduction of Buyer rights, increase in obligations, release, or change to security, insurance or billing account is required, otherwise treated as an assignment (13.3); non-compliant assignments are void (13.4) and a breach is an Event of Default (10.1(k))",
+    "reason": "",
+    "reviewer_action": "accepted",
+    "status": "found",
+    "status_note": "",
+    "unit": "text"
+   },
+   "id": "i5:field:assignment_change_of_control",
+   "key": "assignment_change_of_control",
+   "salt": "91d65192a9eebc1bb1e3329cc6c196e799512e3cb84250c1f17f59752ef44985",
+   "sha256": "8d44edb30a6ebc58c1d69023489600feacaaeda16fef73345f0b2f748ef4e5bb",
+   "source": "extraction_record.json",
+   "type": "json_field"
+  },
+  {
+   "content": {
+    "citation": [
+     {
+      "clause": "5.3",
+      "page": 6
+     },
+     {
+      "clause": "8.1",
+      "page": 7
+     }
+    ],
+    "final_status": "found",
+    "final_value": "$55.00 per MWh of Monthly Delivered Energy, fixed in nominal dollars",
+    "group": "Revenue terms",
+    "id": "contract_price",
+    "level": 1,
+    "proposed_rows": [],
+    "proposed_value": "$55.00 per MWh of Monthly Delivered Energy, fixed in nominal dollars",
+    "reason": "",
+    "reviewer_action": "accepted",
+    "status": "found",
+    "status_note": "Stated in USD per MWh; no conversion needed.",
+    "unit": "USD/MWh"
+   },
+   "id": "i5:field:contract_price",
+   "key": "contract_price",
+   "salt": "2d8047b0fa997b28a1a6cbd2e29919baaff86e93f1d2581980645cac597b5444",
+   "sha256": "6c17f623eeded32904b4944e08e003ad894c31cfdd7050ec469b78bfcb72bbfe",
+   "source": "extraction_record.json",
+   "type": "json_field"
+  },
+  {
+   "content": {
+    "citation": [
+     {
+      "clause": "Definitions: Contract Capacity",
+      "page": 2
+     },
+     {
+      "clause": "Definitions: Interconnection Limit",
+      "page": 3
+     },
+     {
+      "clause": "Exhibit A",
+      "page": 12
+     }
+    ],
+    "final_status": "found",
+    "final_value": "5,232 kW (AC) Contract Capacity; Interconnection Limit 5,232 kW (AC)",
+    "group": "Volume terms",
+    "id": "contracted_capacity",
+    "level": 1,
+    "proposed_rows": [],
+    "proposed_value": "5,232 kW (AC) Contract Capacity; Interconnection Limit 5,232 kW (AC)",
+    "reason": "",
+    "reviewer_action": "accepted",
+    "status": "found",
+    "status_note": "",
+    "unit": "kW (AC)"
+   },
+   "id": "i5:field:contracted_capacity",
+   "key": "contracted_capacity",
+   "salt": "0ba4ab19146bb4cd27aabf13ae5489e5b955b6bfb7e6ce0105b126a2c6be6e0b",
+   "sha256": "cab56269ab9ae6739fcd35c72688fbc2b81b009d027abd392fca4aeccc22dc5c",
+   "source": "extraction_record.json",
+   "type": "json_field"
+  },
+  {
+   "content": {
+    "citation": [
+     {
+      "clause": "9.1",
+      "page": 8
+     },
+     {
+      "clause": "9.2",
+      "page": 8
+     },
+     {
+      "clause": "9.3",
+      "page": 8
+     },
+     {
+      "clause": "9.4",
+      "page": 8
+     },
+     {
+      "clause": "Exhibit C",
+      "page": 14
+     }
+    ],
+    "final_status": "found",
+    "final_value": "Performance Security required only if Seller is not Creditworthy: $6.25 per kW of Contract Capacity, or $32,700, from Execution Date until valid Initial Synchronization Request; $125 per kW, or $654,000, from that request until end of Term. Forms: cash in a Buyer-designated account, a Letter of Credit from a qualifying US bank or branch, or a guaranty from a Creditworthy Affiliate",
+    "group": "Counterparty terms",
+    "id": "credit_support",
+    "level": 3,
+    "proposed_rows": [],
+    "proposed_value": "Performance Security required only if Seller is not Creditworthy: $6.25 per kW of Contract Capacity, or $32,700, from Execution Date until valid Initial Synchronization Request; $125 per kW, or $654,000, from that request until end of Term. Forms: cash in a Buyer-designated account, a Letter of Credit from a qualifying US bank or branch, or a guaranty from a Creditworthy Affiliate",
+    "reason": "",
+    "reviewer_action": "accepted",
+    "status": "found",
+    "status_note": "Posting timing and restoration rules are in Sections 9.4 and 9.5.",
+    "unit": "USD by period"
+   },
+   "id": "i5:field:credit_support",
+   "key": "credit_support",
+   "salt": "86802b14563ca0a34ad418f9cfd20f9acd9a8ad234d48263ce0ebe8e1c75d859",
+   "sha256": "0abcfd61a6576c8d1d45876a925d7775b1df3c1b8b967dad95e7c783eb1af834",
+   "source": "extraction_record.json",
+   "type": "json_field"
+  },
+  {
+   "content": {
+    "citation": [
+     {
+      "clause": "6.6",
+      "page": 7
+     },
+     {
+      "clause": "Definitions: Excused Curtailed Energy",
+      "page": 3
+     }
+    ],
+    "final_status": "ambiguous",
+    "final_value": "Quantities of Excused Curtailed Energy and Force Majeure Energy are to be estimated using a methodology to be agreed upon by the Parties; no methodology is set out",
+    "group": "Operational terms",
+    "id": "curtailed_energy_calculation",
+    "level": 2,
+    "proposed_rows": [],
+    "proposed_value": "Quantities of Excused Curtailed Energy and Force Majeure Energy are to be estimated using a methodology to be agreed upon by the Parties; no methodology is set out",
+    "reason": "",
+    "reviewer_action": "accepted",
+    "status": "ambiguous",
+    "status_note": "The method is left for later agreement between the Parties and is not specified in the document.",
+    "unit": "method"
+   },
+   "id": "i5:field:curtailed_energy_calculation",
+   "key": "curtailed_energy_calculation",
+   "salt": "24f9886102f4c563bd875d6df7f9526266877e9642ba62e6b9356421d0da297d",
+   "sha256": "2e4b58b60956d5fc3097666f0d79c27d911ea89e0a101a5f3575c9f0bf0d21f1",
+   "source": "extraction_record.json",
+   "type": "json_field"
+  },
+  {
+   "content": {
+    "citation": [
+     {
+      "clause": "Definitions: Excused Curtailed Energy",
+      "page": 3
+     },
+     {
+      "clause": "6.5",
+      "page": 6
+     },
+     {
+      "clause": "6.5",
+      "page": 7
+     }
+    ],
+    "final_status": "found",
+    "final_value": "Excused Curtailed Energy (Energy not delivered because Buyer, under the Interconnection Agreement, disconnected or limited the Facility, unless caused by Seller) counts as Deemed Delivered Energy toward the Annual Delivery Percentage; Buyer does not pay for it; no limit on hours of curtailment",
+    "group": "Operational terms",
+    "id": "curtailment_terms",
+    "level": 2,
+    "proposed_rows": [],
+    "proposed_value": "Excused Curtailed Energy (Energy not delivered because Buyer, under the Interconnection Agreement, disconnected or limited the Facility, unless caused by Seller) counts as Deemed Delivered Energy toward the Annual Delivery Percentage; Buyer does not pay for it; no limit on hours of curtailment",
+    "reason": "",
+    "reviewer_action": "accepted",
+    "status": "found",
+    "status_note": "",
+    "unit": "text"
+   },
+   "id": "i5:field:curtailment_terms",
+   "key": "curtailment_terms",
+   "salt": "8e5b5cec0f77f18264f15987e22814e76ff196c4400ae37105c6f5d4a0260614",
+   "sha256": "844380d0c2f2bc491e944955a27461c015bc59d917c992f76570206e43dbf9b6",
+   "source": "extraction_record.json",
+   "type": "json_field"
+  },
+  {
+   "content": {
+    "citation": [
+     {
+      "clause": "5.2",
+      "page": 6
+     },
+     {
+      "clause": "Exhibit A - Point of Interconnection",
+      "page": 12
+     }
+    ],
+    "final_status": "found",
+    "final_value": "Point of Interconnection, where Seller's 12.47 kV tie line connects to Buyer's 12.47 kV distribution circuit; title and risk of loss pass to Buyer there",
+    "group": "Operational terms",
+    "id": "delivery_point",
+    "level": 2,
+    "proposed_rows": [],
+    "proposed_value": "Point of Interconnection, where Seller's 12.47 kV tie line connects to Buyer's 12.47 kV distribution circuit; title and risk of loss pass to Buyer there",
+    "reason": "",
+    "reviewer_action": "accepted",
+    "status": "found",
+    "status_note": "",
+    "unit": "text"
+   },
+   "id": "i5:field:delivery_point",
+   "key": "delivery_point",
+   "salt": "0f4f5a6c91f4ac051a9d2f5a88f36d8a1b7933f9c5b4330d7b3f6066f87cfe8c",
+   "sha256": "2ac331d304ff9f32c4ac977e0e1f6a27c541e9083dc95e4a163810c498703475",
+   "source": "extraction_record.json",
+   "type": "json_field"
+  },
+  {
+   "content": {
+    "citation": [
+     {
+      "clause": "10.3",
+      "page": 9
+     },
+     {
+      "clause": "10.4",
+      "page": 9
+     },
+     {
+      "clause": "10.5",
+      "page": 10
+     }
+    ],
+    "final_status": "found",
+    "final_value": "If Buyer terminates for a Seller Event of Default, Seller pays all amounts then owed plus Liquidated Termination Damages of $125 per kW of Contract Capacity, or $654,000; Buyer owes no termination payment for any reason, and no payment is due on termination under Section 2.5 or 11.4",
+    "group": "Counterparty terms",
+    "id": "early_termination_payment",
+    "level": 3,
+    "proposed_rows": [],
+    "proposed_value": "If Buyer terminates for a Seller Event of Default, Seller pays all amounts then owed plus Liquidated Termination Damages of $125 per kW of Contract Capacity, or $654,000; Buyer owes no termination payment for any reason, and no payment is due on termination under Section 2.5 or 11.4",
+    "reason": "",
+    "reviewer_action": "accepted",
+    "status": "found",
+    "status_note": "Buyer may apply Performance Security toward the Liquidated Termination Damages.",
+    "unit": "USD"
+   },
+   "id": "i5:field:early_termination_payment",
+   "key": "early_termination_payment",
+   "salt": "b020a4136de8e73d5a631f3278b64d15ab9c1e53c4c2b614c491eb223634c0ba",
+   "sha256": "d47026a27501d56d429e29068c86aafc6ab87d1139ea532601d3c621034ef717",
+   "source": "extraction_record.json",
+   "type": "json_field"
+  },
+  {
+   "content": {
+    "citation": [
+     {
+      "clause": "5.4",
+      "page": 6
+     },
+     {
+      "clause": "5.5",
+      "page": 6
+     },
+     {
+      "clause": "Definitions: Environmental Attributes",
+      "page": 3
+     }
+    ],
+    "final_status": "found",
+    "final_value": "Included in the Contract Price; Environmental Attributes transfer to Buyer at the Point of Interconnection at the same time as the Energy; Seller receives no separate payment for them",
+    "group": "Revenue terms",
+    "id": "environmental_attributes",
+    "level": 2,
+    "proposed_rows": [],
+    "proposed_value": "Included in the Contract Price; Environmental Attributes transfer to Buyer at the Point of Interconnection at the same time as the Energy; Seller receives no separate payment for them",
+    "reason": "",
+    "reviewer_action": "accepted",
+    "status": "found",
+    "status_note": "",
+    "unit": "text"
+   },
+   "id": "i5:field:environmental_attributes",
+   "key": "environmental_attributes",
+   "salt": "784dcfbc42f4dc3d01eae4a743ec658cd2ff9c0084824ac99ec85460de2aed5f",
+   "sha256": "7f5bbead13d1fd73e5a8237a8604f9cfb107f006e4ff5ed9a06c4ecd20bf119f",
+   "source": "extraction_record.json",
+   "type": "json_field"
+  },
+  {
+   "content": {
+    "citation": [
+     {
+      "clause": "Definitions: Maximum Energy Contract Amount",
+      "page": 3
+     },
+     {
+      "clause": "6.7",
+      "page": 7
+     },
+     {
+      "clause": "10.1(e)",
+      "page": 9
+     }
+    ],
+    "final_status": "ambiguous",
+    "final_value": "Maximum Energy Contract Amount of 115% of the Annual Energy Contract Amount; delivering above it lets Buyer inspect and is an Event of Default unless Seller demonstrates within 90 Days after year end that the excess did not result from an unapproved Facility modification or from failure to manage output under Prudent Industry Practices",
+    "group": "Volume terms",
+    "id": "excess_delivery_ceiling",
+    "level": 2,
+    "proposed_rows": [],
+    "proposed_value": "Maximum Energy Contract Amount of 115% of the Annual Energy Contract Amount; delivering above it lets Buyer inspect and is an Event of Default unless Seller demonstrates within 90 Days after year end that the excess did not result from an unapproved Facility modification or from failure to manage output under Prudent Industry Practices",
+    "reason": "The exception turns on Seller showing, to Buyer's reasonable satisfaction, that the excess was not caused by an unapproved modification or poor output management (6.7): a judgment standard with no measurable test.",
+    "reviewer_action": "corrected",
+    "status": "found",
+    "status_note": "",
+    "unit": "% of contract amount"
+   },
+   "id": "i5:field:excess_delivery_ceiling",
+   "key": "excess_delivery_ceiling",
+   "salt": "209bc2671049bf3b7e6665bc51d61da1b089f1aab31a83e6e96a9aa0c6c9b2bb",
+   "sha256": "ad25a6a38156c7d23b2b0528538dbc8f7c42fc69412578a181c4321723dc8713",
+   "source": "extraction_record.json",
+   "type": "json_field"
+  },
+  {
+   "content": {
+    "citation": [
+     {
+      "clause": "14.1",
+      "page": 11
+     },
+     {
+      "clause": "14.2",
+      "page": 11
+     }
+    ],
+    "final_status": "found",
+    "final_value": "Georgia law; exclusive jurisdiction of the state and federal courts located in the State of Georgia",
+    "group": "Regulatory terms",
+    "id": "governing_law",
+    "level": 1,
+    "proposed_rows": [],
+    "proposed_value": "Georgia law; exclusive jurisdiction of the state and federal courts located in the State of Georgia",
+    "reason": "",
+    "reviewer_action": "accepted",
+    "status": "found",
+    "status_note": "",
+    "unit": "jurisdiction"
+   },
+   "id": "i5:field:governing_law",
+   "key": "governing_law",
+   "salt": "569b2b53f41ce0a510f43b95fa9055b842dc56a27d573dcae8ce5b1178ee7153",
+   "sha256": "355c3574a94ad7a38ed315a245b99fafe48841886b0c3dbf0daf282275d32f0d",
+   "source": "extraction_record.json",
+   "type": "json_field"
+  },
+  {
+   "content": {
+    "citation": [
+     {
+      "clause": "6.2",
+      "page": 6
+     },
+     {
+      "clause": "6.3",
+      "page": 6
+     },
+     {
+      "clause": "6.4",
+      "page": 6
+     },
+     {
+      "clause": "6.8",
+      "page": 7
+     },
+     {
+      "clause": "10.1(d)",
+      "page": 9
+     }
+    ],
+    "final_status": "found",
+    "final_value": "Annual Delivery Percentage (Annual Delivered Energy plus Deemed Delivered Energy, divided by Annual Energy Contract Amount) must be at least 85% for each Annual Period; if below 85%, Seller must deliver a remediation plan within 10 Business Days after Buyer request; two consecutive shortfalls below 85% are an Event of Default; no damages per MWh of shortfall",
+    "group": "Volume terms",
+    "id": "guaranteed_output",
+    "level": 2,
+    "proposed_rows": [],
+    "proposed_value": "Annual Delivery Percentage (Annual Delivered Energy plus Deemed Delivered Energy, divided by Annual Energy Contract Amount) must be at least 85% for each Annual Period; if below 85%, Seller must deliver a remediation plan within 10 Business Days after Buyer request; two consecutive shortfalls below 85% are an Event of Default; no damages per MWh of shortfall",
+    "reason": "",
+    "reviewer_action": "accepted",
+    "status": "found",
+    "status_note": "",
+    "unit": "% of contract amount"
+   },
+   "id": "i5:field:guaranteed_output",
+   "key": "guaranteed_output",
+   "salt": "f1e4239d5218bf41f5cd205a8dad22be1abbd050fdbcea0c42a25e17a6894cf9",
+   "sha256": "2381eb9004c34eb9d1c42c3fae4b24497b251782afc84cf283b798c21cfb3ea1",
+   "source": "extraction_record.json",
+   "type": "json_field"
+  },
+  {
+   "content": {
+    "citation": [],
+    "final_status": "not_stated",
+    "final_value": "",
+    "group": "Counterparty terms",
+    "id": "lender_step_in",
+    "level": 3,
+    "proposed_rows": [],
+    "proposed_value": "",
+    "reason": "",
+    "reviewer_action": "accepted",
+    "status": "not_stated",
+    "status_note": "Searched Article 13 and Article 10; only a collateral assignment to lenders (Section 13.1) is provided for, with no step-in, cure or pre-termination notice rights for lenders.",
+    "unit": "text"
+   },
+   "id": "i5:field:lender_step_in",
+   "key": "lender_step_in",
+   "salt": "a1c0dcc8581375505397e129a74baf69b7916aad4c437f0fb60855eab4eaf3de",
+   "sha256": "2728add9bc507935c2f7bebf4bba2f01bf54131a70c062b9bfe4c49c488300a0",
+   "source": "extraction_record.json",
+   "type": "json_field"
+  },
+  {
+   "content": {
+    "citation": [
+     {
+      "clause": "7.4",
+      "page": 7
+     },
+     {
+      "clause": "7.5",
+      "page": 7
+     }
+    ],
+    "final_status": "ambiguous",
+    "final_value": "Tolerance of plus or minus 0.5%; if a test shows inaccuracy beyond this, readings are corrected to zero error for the period of inaccuracy if the Parties agree that period, otherwise for one half of the time elapsed since the most recent previous test",
+    "group": "Operational terms",
+    "id": "meter_error_adjustment",
+    "level": 2,
+    "proposed_rows": [],
+    "proposed_value": "Tolerance of plus or minus 0.5%; if a test shows inaccuracy beyond this, readings are corrected to zero error for the period of inaccuracy if the Parties agree that period, otherwise for one half of the time elapsed since the most recent previous test",
+    "reason": "The correction period depends on whether the Parties can agree when the inaccuracy began (7.5); the contract alone cannot say which period applies to a given error, only the fallback if they fail to agree.",
+    "reviewer_action": "corrected",
+    "status": "found",
+    "status_note": "Seller pays for a requested additional test only if the meter is accurate within the tolerance.",
+    "unit": "% threshold; period"
+   },
+   "id": "i5:field:meter_error_adjustment",
+   "key": "meter_error_adjustment",
+   "salt": "18d914f69c91ef603f47ae175e882b1c87513aac05eecef9ff5c24927205c34a",
+   "sha256": "a694125a986f77fe6cd1c7b9be4589d0e70eaba04c8e0e10382bea369471c816",
+   "source": "extraction_record.json",
+   "type": "json_field"
+  },
+  {
+   "content": {
+    "citation": [
+     {
+      "clause": "7.1",
+      "page": 7
+     },
+     {
+      "clause": "7.2",
+      "page": 7
+     },
+     {
+      "clause": "Exhibit A - Metering",
+      "page": 12
+     }
+    ],
+    "final_status": "found",
+    "final_value": "Buyer-owned revenue meter located at the Point of Interconnection; Buyer installs it and Seller reimburses Buyer's cost of buying and installing it; no loss adjustment",
+    "group": "Operational terms",
+    "id": "metering_point",
+    "level": 2,
+    "proposed_rows": [],
+    "proposed_value": "Buyer-owned revenue meter located at the Point of Interconnection; Buyer installs it and Seller reimburses Buyer's cost of buying and installing it; no loss adjustment",
+    "reason": "",
+    "reviewer_action": "accepted",
+    "status": "found",
+    "status_note": "",
+    "unit": "text"
+   },
+   "id": "i5:field:metering_point",
+   "key": "metering_point",
+   "salt": "cfda0bc5eaed7268dee555b4a95ca7733088b074bec093f0325c0892f81ffe52",
+   "sha256": "807f85669c5b922829d8542926813d697ec312a473ddbc6cd9495e8003215fa3",
+   "source": "extraction_record.json",
+   "type": "json_field"
+  },
+  {
+   "content": {
+    "citation": [
+     {
+      "clause": "Parties (preamble)",
+      "page": 2
+     }
+    ],
+    "final_status": "found",
+    "final_value": "Merrowgate Electric Company, a Georgia corporation and investor-owned electric utility subject to Georgia Public Service Commission regulation (Buyer)",
+    "group": "Counterparty terms",
+    "id": "offtaker",
+    "level": 1,
+    "proposed_rows": [],
+    "proposed_value": "Merrowgate Electric Company, a Georgia corporation and investor-owned electric utility subject to Georgia Public Service Commission regulation (Buyer)",
+    "reason": "",
+    "reviewer_action": "accepted",
+    "status": "found",
+    "status_note": "",
+    "unit": "text"
+   },
+   "id": "i5:field:offtaker",
+   "key": "offtaker",
+   "salt": "b00a5469ec7452ed65ed98e5f37b844eb4e989561fb779cd92b0a0dcca6a6406",
+   "sha256": "2940f84ddf8d8786956dba3d5cd64a8335e60e5371dbf0cdedc5f1072acaab27",
+   "source": "extraction_record.json",
+   "type": "json_field"
+  },
+  {
+   "content": {
+    "citation": [],
+    "final_status": "not_stated",
+    "final_value": "",
+    "group": "Counterparty terms",
+    "id": "offtaker_credit_rating",
+    "level": 1,
+    "proposed_rows": [],
+    "proposed_value": "",
+    "reason": "",
+    "reviewer_action": "accepted",
+    "status": "not_stated",
+    "status_note": "Searched for any rating of Buyer; the only rating tests (Creditworthy definition, Section 9.3(b)) apply to Seller, a guarantor or a bank, not Buyer.",
+    "unit": "text"
+   },
+   "id": "i5:field:offtaker_credit_rating",
+   "key": "offtaker_credit_rating",
+   "salt": "859f961ebf8aeb379fc407feba47269afd4b082fe72aec923e146ca2a4622c06",
+   "sha256": "f43d190771ae5cf681e3b5109b336d93336894ce2a20b1e50d78e8a3ef8bb44d",
+   "source": "extraction_record.json",
+   "type": "json_field"
+  },
+  {
+   "content": {
+    "citation": [
+     {
+      "clause": "5.3",
+      "page": 6
+     },
+     {
+      "clause": "12.1",
+      "page": 10
+     }
+    ],
+    "final_status": "found",
+    "final_value": "none",
+    "group": "Revenue terms",
+    "id": "price_escalator",
+    "level": 1,
+    "proposed_rows": [],
+    "proposed_value": "none",
+    "reason": "",
+    "reviewer_action": "accepted",
+    "status": "found",
+    "status_note": "Price is not subject to escalation, indexation or other adjustment; change in law does not change the price.",
+    "unit": "%/yr"
+   },
+   "id": "i5:field:price_escalator",
+   "key": "price_escalator",
+   "salt": "9c2b8b0e6e126832e7e5ee685440628cb2949d1fe3ab5e1ad4379e8fbf4a6fa3",
+   "sha256": "09570495d4e31b250b7d0da785c95fea087573f6d8e0e75f748419efd46af92a",
+   "source": "extraction_record.json",
+   "type": "json_field"
+  },
+  {
+   "content": {
+    "citation": [
+     {
+      "clause": "5.1",
+      "page": 6
+     },
+     {
+      "clause": "Definitions: Solar Output",
+      "page": 3
+     }
+    ],
+    "final_status": "found",
+    "final_value": "Entire Solar Output of the Facility: Seller sells and Buyer purchases all of the Solar Output from the Commercial Operation Date to the end of the Term",
+    "group": "Volume terms",
+    "id": "quantity_structure",
+    "level": 2,
+    "proposed_rows": [],
+    "proposed_value": "Entire Solar Output of the Facility: Seller sells and Buyer purchases all of the Solar Output from the Commercial Operation Date to the end of the Term",
+    "reason": "",
+    "reviewer_action": "accepted",
+    "status": "found",
+    "status_note": "",
+    "unit": "text"
+   },
+   "id": "i5:field:quantity_structure",
+   "key": "quantity_structure",
+   "salt": "0127589462a372da9f1852a0a7385b9fafae5e1acb5460e14c23c78b1c059942",
+   "sha256": "7d3f9352ace3c2e01b6303fa0f1e13e0b631867406114109b8d934cc30332212",
+   "source": "extraction_record.json",
+   "type": "json_field"
+  },
+  {
+   "content": {
+    "citation": [],
+    "final_status": "not_stated",
+    "final_value": "",
+    "group": "Revenue terms",
+    "id": "rec_registry",
+    "level": 2,
+    "proposed_rows": [],
+    "proposed_value": "",
+    "reason": "",
+    "reviewer_action": "accepted",
+    "status": "not_stated",
+    "status_note": "Searched the definitions (REC, Environmental Attributes) and Article 5; no tracking system or registry is named.",
+    "unit": "text"
+   },
+   "id": "i5:field:rec_registry",
+   "key": "rec_registry",
+   "salt": "b2cfc092f9857a6435d3b93514b20e7ee0a98ab88ca780021ac4edbc967a60d2",
+   "sha256": "09abca3292568a9ed29c91a8d704dc44a25a94d8399c337d2c9c621b29dfff0b",
+   "source": "extraction_record.json",
+   "type": "json_field"
+  },
+  {
+   "content": {
+    "citation": [
+     {
+      "clause": "Parties (preamble)",
+      "page": 2
+     },
+     {
+      "clause": "Exhibit A - Seller",
+      "page": 12
+     }
+    ],
+    "final_status": "found",
+    "final_value": "Larkmoor Solar LLC, a Delaware limited liability company, wholly owned subsidiary of Aldermont Energy Holdings",
+    "group": "Counterparty terms",
+    "id": "seller",
+    "level": 1,
+    "proposed_rows": [],
+    "proposed_value": "Larkmoor Solar LLC, a Delaware limited liability company, wholly owned subsidiary of Aldermont Energy Holdings",
+    "reason": "",
+    "reviewer_action": "accepted",
+    "status": "found",
+    "status_note": "",
+    "unit": "text"
+   },
+   "id": "i5:field:seller",
+   "key": "seller",
+   "salt": "84434f5c383281fd19019290acf501ff8b62c1ee44b3349511344cd56b32d065",
+   "sha256": "759a7b85029edbfcb9fcb6a53889884214a1e2e28ad81cb76147c91ca602b2bf",
+   "source": "extraction_record.json",
+   "type": "json_field"
+  },
+  {
+   "content": {
+    "citation": [
+     {
+      "clause": "5.1",
+      "page": 6
+     }
+    ],
+    "final_status": "found",
+    "final_value": "Physical sale: Seller delivers the Energy and Buyer takes delivery at the Point of Interconnection",
+    "group": "Counterparty terms",
+    "id": "settlement_type",
+    "level": 1,
+    "proposed_rows": [],
+    "proposed_value": "Physical sale: Seller delivers the Energy and Buyer takes delivery at the Point of Interconnection",
+    "reason": "",
+    "reviewer_action": "accepted",
+    "status": "found",
+    "status_note": "",
+    "unit": "text"
+   },
+   "id": "i5:field:settlement_type",
+   "key": "settlement_type",
+   "salt": "fe168dee9a59ebecbb84277fdb7baf42937e13d4930512b2abbc6dd58f74e98c",
+   "sha256": "08ede1d36f8079edc5643e5882d523bcd0372260bcf66582a83108b1409617dc",
+   "source": "extraction_record.json",
+   "type": "json_field"
+  },
+  {
+   "content": {
+    "citation": [
+     {
+      "clause": "Definitions: Delivery Term; Scheduled Commercial Operation Date",
+      "page": 3
+     },
+     {
+      "clause": "2.2",
+      "page": 4
+     },
+     {
+      "clause": "2.3",
+      "page": 4
+     }
+    ],
+    "final_status": "found",
+    "final_value": "Delivery Term of 30 Annual Periods, from January 1, 2025 through December 31, 2054; Term begins on Execution Date (March 12, 2024); Scheduled Commercial Operation Date January 1, 2025",
+    "group": "Volume terms",
+    "id": "term_and_start_date",
+    "level": 1,
+    "proposed_rows": [],
+    "proposed_value": "Delivery Term of 30 Annual Periods, from January 1, 2025 through December 31, 2054; Term begins on Execution Date (March 12, 2024); Scheduled Commercial Operation Date January 1, 2025",
+    "reason": "",
+    "reviewer_action": "accepted",
+    "status": "found",
+    "status_note": "If the Commercial Operation Date falls after January 1, 2025, the Delivery Term is not extended and the first Annual Energy Contract Amount is reduced pro rata.",
+    "unit": "years; dates"
+   },
+   "id": "i5:field:term_and_start_date",
+   "key": "term_and_start_date",
+   "salt": "285eea6358170ac316d14e67aec2760074249954a4822d90f78a2f37d8312065",
+   "sha256": "597954e8bc97d07cb086b0a12d7b20939014c37b2f4b090581736dde056d9dd7",
+   "source": "extraction_record.json",
+   "type": "json_field"
+  },
+  {
+   "content": {
+    "interface": "I5",
+    "run": {
+     "cost_usd": 0.007848,
+     "fields_version": "1.0",
+     "message_id": "msg_011ChN32ZK6hQb8MQ9FdSLsT",
+     "model": "claude-haiku-5-5",
+     "pdf_sha256": "bcf1c3192ead4f1ba6ac7c87cf1c1de1df3fa164f59bf7d4a015518f9f8a28da",
+     "prompt_version": "v1",
+     "run_file": "20261124T160352Z_claude-haiku-5-5.json",
+     "sdk": "anthropic 2.7.0",
+     "time_utc": "2026-11-24T16:03:23+00:00",
+     "usage": {
+      "input_tokens": 40061,
+      "output_tokens": 7683
+     }
+    }
+   },
+   "id": "i5:meta",
+   "salt": "70dbd2533af6346a98487c5ba6ba9a176a4a02e5769d64f5e7d4baebbdb2d6fe",
+   "sha256": "5584a0e69ecd6a795eb3bf8e6ee8750e5aaacaf8f4faa1f301d54f7bafdfa24a",
+   "source": "extraction_record.json",
+   "type": "json_without_fields"
+  },
+  {
+   "content": {
+    "data_status": "final",
+    "events_applied": "E1;E5",
+    "excused_curtailed_mwh": "0.000",
+    "expected_mwh": "890.957",
+    "grid_consumption_mwh": "2.178",
+    "grid_feed_in_mwh": "823.618",
+    "meter_correction_mwh": "0.000",
+    "month": "2025-01",
+    "pv_generation_mwh": "846.278",
+    "source_sha256": "804a2f26d1fcf23a85b6143ef056a6f28e22f3a7c24ddc2daace920ece7368f5"
+   },
+   "id": "row:data/delivered/delivered_monthly.csv#2025-01",
+   "key": "2025-01",
+   "key_column": "month",
+   "salt": "4a6e0da7a50dbed31723b822d9e8ed80ee93745a445167c3804f8af1b4c39207",
+   "sha256": "bd75563b9e385901e8b83a75e39a12d710c6b9844e54b5519411e97ff4ec3785",
+   "source": "data/delivered/delivered_monthly.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "data_status": "final",
+    "events_applied": "E1;E5",
+    "excused_curtailed_mwh": "0.000",
+    "expected_mwh": "882.647",
+    "grid_consumption_mwh": "1.870",
+    "grid_feed_in_mwh": "815.936",
+    "meter_correction_mwh": "0.000",
+    "month": "2025-02",
+    "pv_generation_mwh": "839.160",
+    "source_sha256": "dd3daef2b5c9367a2e4c13792e6c43d17dda848dd012927453ff5d1bf2950704"
+   },
+   "id": "row:data/delivered/delivered_monthly.csv#2025-02",
+   "key": "2025-02",
+   "key_column": "month",
+   "salt": "345333b822244e9bd53de8d039eea2705643a0ed5f33e74b8c6f5bf11aaaeb15",
+   "sha256": "b80ae26950a0b5e7de1b23c8728a8c65160a079909cd6a977e9cc1aeb2a650ae",
+   "source": "data/delivered/delivered_monthly.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "data_status": "final",
+    "events_applied": "E1;E5",
+    "excused_curtailed_mwh": "0.000",
+    "expected_mwh": "1193.116",
+    "grid_consumption_mwh": "1.911",
+    "grid_feed_in_mwh": "1102.940",
+    "meter_correction_mwh": "0.000",
+    "month": "2025-03",
+    "pv_generation_mwh": "1135.874",
+    "source_sha256": "787176a1f054d3539e7f4ff80f8a1c536f06f6dc33b2348e6c6849ab0841d8e3"
+   },
+   "id": "row:data/delivered/delivered_monthly.csv#2025-03",
+   "key": "2025-03",
+   "key_column": "month",
+   "salt": "ccdbbb65a3b747479592f73970c537799a62f542c1648c4a7cae73f18409eb3b",
+   "sha256": "6a54bbbef8b5b95b92a28759979ef4271157dfbe601926698e26c9156aa45716",
+   "source": "data/delivered/delivered_monthly.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "data_status": "final",
+    "events_applied": "E1;E2;E5",
+    "excused_curtailed_mwh": "0.000",
+    "expected_mwh": "1320.517",
+    "grid_consumption_mwh": "1.625",
+    "grid_feed_in_mwh": "1119.902",
+    "meter_correction_mwh": "0.000",
+    "month": "2025-04",
+    "pv_generation_mwh": "1152.829",
+    "source_sha256": "51e4fdea6b8bccc0b099cf0dd747bfab9220e826e3e66a70cd26ad393449d654"
+   },
+   "id": "row:data/delivered/delivered_monthly.csv#2025-04",
+   "key": "2025-04",
+   "key_column": "month",
+   "salt": "774e87e69b806e25da4d0788c6c953e80d6d321c410ddf8dda2ffed208dd3677",
+   "sha256": "504573b08fefcd3f87295ce8d09d381b861787540b2663cdea28c67034354b90",
+   "source": "data/delivered/delivered_monthly.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "data_status": "corrected",
+    "events_applied": "E1;E5",
+    "excused_curtailed_mwh": "0.000",
+    "expected_mwh": "1208.722",
+    "grid_consumption_mwh": "1.599",
+    "grid_feed_in_mwh": "1117.367",
+    "meter_correction_mwh": "4.871",
+    "month": "2025-05",
+    "pv_generation_mwh": "1149.349",
+    "source_sha256": "eba5740c34e9a1c1b885224552e319fd6afc3c180a23f5afd8654e76964a2bae"
+   },
+   "id": "row:data/delivered/delivered_monthly.csv#2025-05",
+   "key": "2025-05",
+   "key_column": "month",
+   "salt": "761af751c3442743570a5d024e1821811a24e5043bd73ce1126f306ada57174a",
+   "sha256": "28764deecc412c9809a0bf85003bbdbf2ba77710c22f8b96f322306ecf4c6bb2",
+   "source": "data/delivered/delivered_monthly.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "data_status": "corrected",
+    "events_applied": "E1;E5",
+    "excused_curtailed_mwh": "0.000",
+    "expected_mwh": "1329.469",
+    "grid_consumption_mwh": "1.425",
+    "grid_feed_in_mwh": "1228.988",
+    "meter_correction_mwh": "7.418",
+    "month": "2025-06",
+    "pv_generation_mwh": "1264.440",
+    "source_sha256": "82c65ba438dceac3fb57346b5bec183bdd9a8831d8438e30eb0499b99d33693c"
+   },
+   "id": "row:data/delivered/delivered_monthly.csv#2025-06",
+   "key": "2025-06",
+   "key_column": "month",
+   "salt": "f7a834f649bd33f4ba2e0e57b5762d87eed3d68a92d3d75972aaca7459a0a948",
+   "sha256": "483a36f9c35e839ccbabe5bff5e0dd691b7b799eae6b490b6627f4a01dd0ca75",
+   "source": "data/delivered/delivered_monthly.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "data_status": "corrected",
+    "events_applied": "E1;E5",
+    "excused_curtailed_mwh": "0.000",
+    "expected_mwh": "1441.841",
+    "grid_consumption_mwh": "1.571",
+    "grid_feed_in_mwh": "1332.867",
+    "meter_correction_mwh": "8.045",
+    "month": "2025-07",
+    "pv_generation_mwh": "1372.273",
+    "source_sha256": "063d5f3558d6d3dc41b67cbe97e23c15a57138ac9278e1bdd8d287c634a95d1f"
+   },
+   "id": "row:data/delivered/delivered_monthly.csv#2025-07",
+   "key": "2025-07",
+   "key_column": "month",
+   "salt": "35d13dec9c73a3476caf130d97e83981370dc37a565036f333de7d2661c6f366",
+   "sha256": "a217c2d4fab3081253a43d68fa926b472d5570c2fd2e33317352f7a32606a6b0",
+   "source": "data/delivered/delivered_monthly.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "data_status": "corrected",
+    "events_applied": "E1;E5",
+    "excused_curtailed_mwh": "0.000",
+    "expected_mwh": "1136.185",
+    "grid_consumption_mwh": "1.761",
+    "grid_feed_in_mwh": "1050.312",
+    "meter_correction_mwh": "6.340",
+    "month": "2025-08",
+    "pv_generation_mwh": "1079.509",
+    "source_sha256": "c370c59eed9ba2f6f432272ab5a137e726537bbfb0bd85e0f5ae0744556c2410"
+   },
+   "id": "row:data/delivered/delivered_monthly.csv#2025-08",
+   "key": "2025-08",
+   "key_column": "month",
+   "salt": "ce973f34b2194b8d3ea6ca8b4f80822ce4c294395b42990daf53ff0bd9d341e5",
+   "sha256": "2674f3b8518045d5d0cd0fef6e6947d9a33838009dfbef0bf7d1917ac1354c65",
+   "source": "data/delivered/delivered_monthly.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "data_status": "corrected",
+    "events_applied": "E1;E5",
+    "excused_curtailed_mwh": "0.000",
+    "expected_mwh": "1266.627",
+    "grid_consumption_mwh": "1.756",
+    "grid_feed_in_mwh": "1170.895",
+    "meter_correction_mwh": "7.068",
+    "month": "2025-09",
+    "pv_generation_mwh": "1205.639",
+    "source_sha256": "e1f25fef5b61d38edf902acd55d09325278aeb8a4f047a79f2f5e10041c5fb9a"
+   },
+   "id": "row:data/delivered/delivered_monthly.csv#2025-09",
+   "key": "2025-09",
+   "key_column": "month",
+   "salt": "864f86fba7825d54eef089cb38938b73de212c7c9d8f31515661889d33976ece",
+   "sha256": "6f7a8ba55901458fdaff3587cd345c1f4922de60dfe7fb569c17fce823881315",
+   "source": "data/delivered/delivered_monthly.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "data_status": "corrected",
+    "events_applied": "E1;E5",
+    "excused_curtailed_mwh": "0.000",
+    "expected_mwh": "1013.147",
+    "grid_consumption_mwh": "2.057",
+    "grid_feed_in_mwh": "936.573",
+    "meter_correction_mwh": "5.653",
+    "month": "2025-10",
+    "pv_generation_mwh": "963.145",
+    "source_sha256": "8211371ef8d3c3d77f9a2a2ceff489c810e04ab53b3d6cee159914d07f077a5b"
+   },
+   "id": "row:data/delivered/delivered_monthly.csv#2025-10",
+   "key": "2025-10",
+   "key_column": "month",
+   "salt": "054a8b7fdd493b5c15685493ae631396d51c768c0e6dfba152227e30e3b622b3",
+   "sha256": "f56ea6b8edc64dae201b4edeb1a0a4b444665b58eb5f09da606957e1dd38b5a0",
+   "source": "data/delivered/delivered_monthly.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "data_status": "corrected",
+    "events_applied": "E1;E5",
+    "excused_curtailed_mwh": "0.000",
+    "expected_mwh": "996.182",
+    "grid_consumption_mwh": "2.066",
+    "grid_feed_in_mwh": "924.482",
+    "meter_correction_mwh": "1.968",
+    "month": "2025-11",
+    "pv_generation_mwh": "946.484",
+    "source_sha256": "5d2dd8ee43f2ddedeb2726c65b28a4d277bc67b8095f9fbcaf61216db9bd46f1"
+   },
+   "id": "row:data/delivered/delivered_monthly.csv#2025-11",
+   "key": "2025-11",
+   "key_column": "month",
+   "salt": "a72487c6dd19f2c41bf618e2c19f85205150caf6a0f94b9708fe23c58a702fc3",
+   "sha256": "8ed434facd0440ad9c1fbab99db300cd8c9fb4ccd7bc1d8b730d128620a84c05",
+   "source": "data/delivered/delivered_monthly.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "data_status": "final",
+    "events_applied": "E1",
+    "excused_curtailed_mwh": "0.000",
+    "expected_mwh": "732.337",
+    "grid_consumption_mwh": "2.149",
+    "grid_feed_in_mwh": "681.073",
+    "meter_correction_mwh": "0.000",
+    "month": "2025-12",
+    "pv_generation_mwh": "694.375",
+    "source_sha256": "654dfc459fe56d705995e7bcd66f3156bbcdc512142bcb204b0465d53dcb66a6"
+   },
+   "id": "row:data/delivered/delivered_monthly.csv#2025-12",
+   "key": "2025-12",
+   "key_column": "month",
+   "salt": "a25966c795d43c120467f4941948eb4aeb90061c3d22446cd2511f1ca03234bc",
+   "sha256": "1fcce11e4ad64e6c48fdc767b6c264a0d54e9a5347b330a046a859a14d336446",
+   "source": "data/delivered/delivered_monthly.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "data_status": "final",
+    "events_applied": "E1",
+    "excused_curtailed_mwh": "0.000",
+    "expected_mwh": "774.224",
+    "grid_consumption_mwh": "2.178",
+    "grid_feed_in_mwh": "720.028",
+    "meter_correction_mwh": "0.000",
+    "month": "2026-01",
+    "pv_generation_mwh": "734.335",
+    "source_sha256": "fa2cac27c76900e7245081e37b7ecb7a2d926a53c7e05c0b36e6b5d398537564"
+   },
+   "id": "row:data/delivered/delivered_monthly.csv#2026-01",
+   "key": "2026-01",
+   "key_column": "month",
+   "salt": "4799be6333f21d48cfc2ae67be75e48158350948be39ec6358b57c3e17234d19",
+   "sha256": "90ef49e7033653d4a75e1c1dc25de00e5808715f979092bc1884c6f77b04337e",
+   "source": "data/delivered/delivered_monthly.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "data_status": "final",
+    "events_applied": "E1",
+    "excused_curtailed_mwh": "0.000",
+    "expected_mwh": "834.947",
+    "grid_consumption_mwh": "1.870",
+    "grid_feed_in_mwh": "776.500",
+    "meter_correction_mwh": "0.000",
+    "month": "2026-02",
+    "pv_generation_mwh": "793.659",
+    "source_sha256": "9c740ee4ea23b7eeccb02e7137505f086f8c319e4728d38e0e23f3f8c060b932"
+   },
+   "id": "row:data/delivered/delivered_monthly.csv#2026-02",
+   "key": "2026-02",
+   "key_column": "month",
+   "salt": "9c3e7aca87d0e9e8563229c58d6ad696da35b65fdee2b7aa5a404121bb7bec1d",
+   "sha256": "db0dd96bce5c06d9e80ab0f61fc2cc382d19657ac2cc1370fa5f5428152c417a",
+   "source": "data/delivered/delivered_monthly.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "data_status": "final",
+    "events_applied": "E1",
+    "excused_curtailed_mwh": "0.000",
+    "expected_mwh": "1231.681",
+    "grid_consumption_mwh": "1.902",
+    "grid_feed_in_mwh": "1145.463",
+    "meter_correction_mwh": "0.000",
+    "month": "2026-03",
+    "pv_generation_mwh": "1172.358",
+    "source_sha256": "8cce25567a1b0ddb9151bb1169aa179f6c02a6b7254f6a60d04634c498196919"
+   },
+   "id": "row:data/delivered/delivered_monthly.csv#2026-03",
+   "key": "2026-03",
+   "key_column": "month",
+   "salt": "788cd917ff4533d653347fd12a940002d3f26b9c33748bf624c673b5af939e70",
+   "sha256": "1970abc111e8f13ae6af9396c867ff9f207ab01d3e9ae137503ba84547e2eb57",
+   "source": "data/delivered/delivered_monthly.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "data_status": "final",
+    "events_applied": "E1;E4",
+    "excused_curtailed_mwh": "153.152",
+    "expected_mwh": "1324.561",
+    "grid_consumption_mwh": "1.949",
+    "grid_feed_in_mwh": "1078.690",
+    "meter_correction_mwh": "0.000",
+    "month": "2026-04",
+    "pv_generation_mwh": "1104.192",
+    "source_sha256": "55ff1328b3ed6537a8dac21cb039abec0e9f837fad15d2a82b9b15ec32426896"
+   },
+   "id": "row:data/delivered/delivered_monthly.csv#2026-04",
+   "key": "2026-04",
+   "key_column": "month",
+   "salt": "c677c48e33b19f8b0af9777f6c497c78472bcd8af37c7e16f865319f615e84a6",
+   "sha256": "3d6cfa7303e825d9ef045213d1d2890d571d1e06497d81ab6efe9762ad8dd699",
+   "source": "data/delivered/delivered_monthly.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "data_status": "final",
+    "events_applied": "E1",
+    "excused_curtailed_mwh": "0.000",
+    "expected_mwh": "1150.979",
+    "grid_consumption_mwh": "1.615",
+    "grid_feed_in_mwh": "1070.411",
+    "meter_correction_mwh": "0.000",
+    "month": "2026-05",
+    "pv_generation_mwh": "1093.926",
+    "source_sha256": "dbeba5c6dd6c775225ae75e6ceaea45f3e8181d7c794616de1ba850dd8761de6"
+   },
+   "id": "row:data/delivered/delivered_monthly.csv#2026-05",
+   "key": "2026-05",
+   "key_column": "month",
+   "salt": "a554c00a494aa9764b32c9107763a1a9c5968038b3a2fa27c848a417f3b5e9ab",
+   "sha256": "c059dd6c599e4665b9250f93e4e1097d6fa7219df5a5711835cfeedb5e824ea9",
+   "source": "data/delivered/delivered_monthly.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "data_status": "final",
+    "events_applied": "E1",
+    "excused_curtailed_mwh": "0.000",
+    "expected_mwh": "1229.819",
+    "grid_consumption_mwh": "1.427",
+    "grid_feed_in_mwh": "1143.731",
+    "meter_correction_mwh": "0.000",
+    "month": "2026-06",
+    "pv_generation_mwh": "1169.098",
+    "source_sha256": "03c8236528e4073b8138525c18f87d035e3e0e8ce3559e7f59c1d1fcb8eb802e"
+   },
+   "id": "row:data/delivered/delivered_monthly.csv#2026-06",
+   "key": "2026-06",
+   "key_column": "month",
+   "salt": "77629d90d920db9e03bf8a257ae3136094db19c7ae638805a3c2564c93545a11",
+   "sha256": "6052644d1ac914e5dd59988bf3d22936b6c944364fa77c1b7065d89e7037bada",
+   "source": "data/delivered/delivered_monthly.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "data_status": "final",
+    "events_applied": "E1;E3",
+    "excused_curtailed_mwh": "0.000",
+    "expected_mwh": "1334.285",
+    "grid_consumption_mwh": "1.532",
+    "grid_feed_in_mwh": "894.540",
+    "meter_correction_mwh": "0.000",
+    "month": "2026-07",
+    "pv_generation_mwh": "911.515",
+    "source_sha256": "5118d3a41a70abc245c9f10b3d2ccef05e55a33ffd981e2e459b38d250d93ea5"
+   },
+   "id": "row:data/delivered/delivered_monthly.csv#2026-07",
+   "key": "2026-07",
+   "key_column": "month",
+   "salt": "2d77cfe16b733856baf2855837ff0fe18da137a455f5cd8a90dac841767b8888",
+   "sha256": "7b4bd7cf31c28eaf185a4b6babe0a0761ccb23967382bdaac5c1ea0a1aa13b34",
+   "source": "data/delivered/delivered_monthly.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "data_status": "final",
+    "events_applied": "E1;E3",
+    "excused_curtailed_mwh": "0.000",
+    "expected_mwh": "1248.951",
+    "grid_consumption_mwh": "1.736",
+    "grid_feed_in_mwh": "1119.341",
+    "meter_correction_mwh": "0.000",
+    "month": "2026-08",
+    "pv_generation_mwh": "1144.926",
+    "source_sha256": "d4fc4c278f013301da827b23ef5d17b69e7b7649add5d93fffd5bc7b48a2fd17"
+   },
+   "id": "row:data/delivered/delivered_monthly.csv#2026-08",
+   "key": "2026-08",
+   "key_column": "month",
+   "salt": "a722d9e9713c4a2b2098ac2c8f62e7561ba2894eda19a542950ad3490f655a59",
+   "sha256": "66a120701b699bbb26457283e270285e704d79896e7c2c6490a022ce4c9afd7b",
+   "source": "data/delivered/delivered_monthly.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "adp_pct": "95.818",
+    "comparison_amount_mwh": "12885.168",
+    "consecutive_years_below": "0",
+    "contract_amount_mwh": "12885.168",
+    "deemed_delivered_mwh": "0.000",
+    "delivered_mwh": "12346.316",
+    "delivered_recorded_mwh": "12304.953",
+    "energy_payment_usd": "676772.44",
+    "excused_curtailed_mwh": "0.000",
+    "force_majeure_mwh": "0.000",
+    "meter_correction_mwh": "41.363",
+    "meter_correction_payment_usd": "2274.98",
+    "meter_undercount_uncorrected_mwh": "25.188",
+    "months": "12",
+    "p50_mwh_reference": "12885.168",
+    "p90_mwh_reference": "12146.104",
+    "page_assumptions": "R2b",
+    "period_share": "1.000000",
+    "status_vs_threshold": "above",
+    "threshold_pct": "85",
+    "year": "2025",
+    "year_status": "complete"
+   },
+   "id": "row:data/results/results_annual.csv#2025",
+   "key": "2025",
+   "key_column": "year",
+   "salt": "2776bd3836abf567c661bb0e0e65c10e272aba1f856954c0ef4796d1bb46ec3d",
+   "sha256": "2249d08c447f57d0bc219c3f3790c8035720d028407308c25f7f0e9ccce6d909",
+   "source": "data/results/results_annual.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "adp_pct": "88.960",
+    "comparison_amount_mwh": "9107.253",
+    "consecutive_years_below": "0",
+    "contract_amount_mwh": "12820.742",
+    "deemed_delivered_mwh": "153.152",
+    "delivered_mwh": "7948.704",
+    "delivered_recorded_mwh": "7948.704",
+    "energy_payment_usd": "437178.74",
+    "excused_curtailed_mwh": "153.152",
+    "force_majeure_mwh": "0.000",
+    "meter_correction_mwh": "0.000",
+    "meter_correction_payment_usd": "0.00",
+    "meter_undercount_uncorrected_mwh": "0.000",
+    "months": "8",
+    "p50_mwh_reference": "12820.742",
+    "p90_mwh_reference": "12085.374",
+    "page_assumptions": "R2a;C-2",
+    "period_share": "0.710353",
+    "status_vs_threshold": "provisional above",
+    "threshold_pct": "85",
+    "year": "2026",
+    "year_status": "provisional"
+   },
+   "id": "row:data/results/results_annual.csv#2026",
+   "key": "2026",
+   "key_column": "year",
+   "salt": "35ab885e71b8a729ef6dbdc27e8f998345adddfbbf459b14f5f4861e803a6853",
+   "sha256": "827be345cb1de099301586c3d03988d3e14cd78b3738f942fd5485e508027990",
+   "source": "data/results/results_annual.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "data_status": "final",
+    "delivered_recorded_mwh": "823.618",
+    "energy_payment_usd": "45298.99",
+    "excused_curtailed_mwh_unpaid": "0.000",
+    "meter_correction_mwh": "0.000",
+    "meter_correction_payment_usd": "0.00",
+    "month": "2025-01",
+    "price_usd_per_mwh": "55.00"
+   },
+   "id": "row:data/results/results_monthly.csv#2025-01",
+   "key": "2025-01",
+   "key_column": "month",
+   "salt": "f3439103d730291c16f717eabf5d948d2c4ba596b4ef307b74756b0d7e4b9881",
+   "sha256": "b16dda75cec55ad8c369b607681a6fff4869923f64edda7b503d52aa49efaee5",
+   "source": "data/results/results_monthly.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "data_status": "final",
+    "delivered_recorded_mwh": "815.936",
+    "energy_payment_usd": "44876.48",
+    "excused_curtailed_mwh_unpaid": "0.000",
+    "meter_correction_mwh": "0.000",
+    "meter_correction_payment_usd": "0.00",
+    "month": "2025-02",
+    "price_usd_per_mwh": "55.00"
+   },
+   "id": "row:data/results/results_monthly.csv#2025-02",
+   "key": "2025-02",
+   "key_column": "month",
+   "salt": "a3fc693d819c8ae25620ab94eba5c789dff8f08d9874efb7d1f9a5f40b2e8855",
+   "sha256": "fe673240af15afd3432a6c63c5c26de3b69c9573db40ae625e0f5e19560b6400",
+   "source": "data/results/results_monthly.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "data_status": "final",
+    "delivered_recorded_mwh": "1102.940",
+    "energy_payment_usd": "60661.70",
+    "excused_curtailed_mwh_unpaid": "0.000",
+    "meter_correction_mwh": "0.000",
+    "meter_correction_payment_usd": "0.00",
+    "month": "2025-03",
+    "price_usd_per_mwh": "55.00"
+   },
+   "id": "row:data/results/results_monthly.csv#2025-03",
+   "key": "2025-03",
+   "key_column": "month",
+   "salt": "09b46527158d053c54b6bea1d6b02f7e8aa6972c08ec8648a33193b25b32348c",
+   "sha256": "65241783985cb93dc81b17bdb3edd9488ea57f08196a9b935f5bf4118382f0a0",
+   "source": "data/results/results_monthly.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "data_status": "final",
+    "delivered_recorded_mwh": "1119.902",
+    "energy_payment_usd": "61594.61",
+    "excused_curtailed_mwh_unpaid": "0.000",
+    "meter_correction_mwh": "0.000",
+    "meter_correction_payment_usd": "0.00",
+    "month": "2025-04",
+    "price_usd_per_mwh": "55.00"
+   },
+   "id": "row:data/results/results_monthly.csv#2025-04",
+   "key": "2025-04",
+   "key_column": "month",
+   "salt": "005db13f628dca1a793534aa82ea8e6b93ee64be48355392034927f66e44594e",
+   "sha256": "6197fe27390fc438a18de7a8275b4dcdbb8f6c85cfb6dbd3cf32d9dcdd814c13",
+   "source": "data/results/results_monthly.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "data_status": "corrected",
+    "delivered_recorded_mwh": "1117.367",
+    "energy_payment_usd": "61455.19",
+    "excused_curtailed_mwh_unpaid": "0.000",
+    "meter_correction_mwh": "4.871",
+    "meter_correction_payment_usd": "267.91",
+    "month": "2025-05",
+    "price_usd_per_mwh": "55.00"
+   },
+   "id": "row:data/results/results_monthly.csv#2025-05",
+   "key": "2025-05",
+   "key_column": "month",
+   "salt": "7a65e87a6edb209b1a6ded7fe713d407776977e130ac1ec60a95f7f375653ef2",
+   "sha256": "6cfd35c4d41eafa26f6358cfc4d793b26a0a6add03c95af8e363f34413f603cb",
+   "source": "data/results/results_monthly.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "data_status": "corrected",
+    "delivered_recorded_mwh": "1228.988",
+    "energy_payment_usd": "67594.34",
+    "excused_curtailed_mwh_unpaid": "0.000",
+    "meter_correction_mwh": "7.418",
+    "meter_correction_payment_usd": "407.99",
+    "month": "2025-06",
+    "price_usd_per_mwh": "55.00"
+   },
+   "id": "row:data/results/results_monthly.csv#2025-06",
+   "key": "2025-06",
+   "key_column": "month",
+   "salt": "177b1390885acba23bfd84c070c98b38765fdb4c4647781dce5a1dd8f3b9bcab",
+   "sha256": "17a29b07276ae211a545f99f4dca9bc421e3a3496a09336b08a853a23d6b8c69",
+   "source": "data/results/results_monthly.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "data_status": "corrected",
+    "delivered_recorded_mwh": "1332.867",
+    "energy_payment_usd": "73307.69",
+    "excused_curtailed_mwh_unpaid": "0.000",
+    "meter_correction_mwh": "8.045",
+    "meter_correction_payment_usd": "442.48",
+    "month": "2025-07",
+    "price_usd_per_mwh": "55.00"
+   },
+   "id": "row:data/results/results_monthly.csv#2025-07",
+   "key": "2025-07",
+   "key_column": "month",
+   "salt": "ccc9699229392db6278722b5d90fd2500764a10697977144ce2e3b75ce739ac5",
+   "sha256": "75f1d00331410854331b716e37ed44bec0b856fe89d3cf73daf91c6c27bec6f2",
+   "source": "data/results/results_monthly.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "data_status": "corrected",
+    "delivered_recorded_mwh": "1050.312",
+    "energy_payment_usd": "57767.16",
+    "excused_curtailed_mwh_unpaid": "0.000",
+    "meter_correction_mwh": "6.340",
+    "meter_correction_payment_usd": "348.70",
+    "month": "2025-08",
+    "price_usd_per_mwh": "55.00"
+   },
+   "id": "row:data/results/results_monthly.csv#2025-08",
+   "key": "2025-08",
+   "key_column": "month",
+   "salt": "77b324c7f955a51ccedf4dcd0e0faf944b08b04e1ef0ddaa2f0ae683f189cbb3",
+   "sha256": "527797491fd7a80dc3ed9edeb0946b5078478e04ae83e6129a8238577b357379",
+   "source": "data/results/results_monthly.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "data_status": "corrected",
+    "delivered_recorded_mwh": "1170.895",
+    "energy_payment_usd": "64399.23",
+    "excused_curtailed_mwh_unpaid": "0.000",
+    "meter_correction_mwh": "7.068",
+    "meter_correction_payment_usd": "388.74",
+    "month": "2025-09",
+    "price_usd_per_mwh": "55.00"
+   },
+   "id": "row:data/results/results_monthly.csv#2025-09",
+   "key": "2025-09",
+   "key_column": "month",
+   "salt": "8a3d8b099dc09b482bfba232256e49351916d51eced35061ccabe209a044364d",
+   "sha256": "4f397528e3bb200f1fa0ed51e526470360057edf29a4d3a443dc9263e87e5166",
+   "source": "data/results/results_monthly.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "data_status": "corrected",
+    "delivered_recorded_mwh": "936.573",
+    "energy_payment_usd": "51511.52",
+    "excused_curtailed_mwh_unpaid": "0.000",
+    "meter_correction_mwh": "5.653",
+    "meter_correction_payment_usd": "310.92",
+    "month": "2025-10",
+    "price_usd_per_mwh": "55.00"
+   },
+   "id": "row:data/results/results_monthly.csv#2025-10",
+   "key": "2025-10",
+   "key_column": "month",
+   "salt": "9df8c747ab09466b30c7623bb560a2d0b08f22f606892fab6394ac1c575f2a12",
+   "sha256": "663868bb4bae9821b7412f3b384360e44d5166b83cbf75ec59e377869b451b7f",
+   "source": "data/results/results_monthly.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "data_status": "corrected",
+    "delivered_recorded_mwh": "924.482",
+    "energy_payment_usd": "50846.51",
+    "excused_curtailed_mwh_unpaid": "0.000",
+    "meter_correction_mwh": "1.968",
+    "meter_correction_payment_usd": "108.24",
+    "month": "2025-11",
+    "price_usd_per_mwh": "55.00"
+   },
+   "id": "row:data/results/results_monthly.csv#2025-11",
+   "key": "2025-11",
+   "key_column": "month",
+   "salt": "b296635af106b543e6bef97146fad9c628533e85749221bcdb6f034cc023179d",
+   "sha256": "8fb7fa152c5911e54ef7fc153cdeae9bc3fe1fae7fa685efd6c96e4a26bc1f62",
+   "source": "data/results/results_monthly.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "data_status": "final",
+    "delivered_recorded_mwh": "681.073",
+    "energy_payment_usd": "37459.02",
+    "excused_curtailed_mwh_unpaid": "0.000",
+    "meter_correction_mwh": "0.000",
+    "meter_correction_payment_usd": "0.00",
+    "month": "2025-12",
+    "price_usd_per_mwh": "55.00"
+   },
+   "id": "row:data/results/results_monthly.csv#2025-12",
+   "key": "2025-12",
+   "key_column": "month",
+   "salt": "c575f6aa58d1b5c079a1af5954086f5c6c404a9102911ef7ccbb3bf43dfd24b2",
+   "sha256": "443708c43e574c3c01d76daf5d96c3ab229eed3306b6025008f07d3d4ece3ed2",
+   "source": "data/results/results_monthly.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "data_status": "final",
+    "delivered_recorded_mwh": "720.028",
+    "energy_payment_usd": "39601.54",
+    "excused_curtailed_mwh_unpaid": "0.000",
+    "meter_correction_mwh": "0.000",
+    "meter_correction_payment_usd": "0.00",
+    "month": "2026-01",
+    "price_usd_per_mwh": "55.00"
+   },
+   "id": "row:data/results/results_monthly.csv#2026-01",
+   "key": "2026-01",
+   "key_column": "month",
+   "salt": "d64e23719587912429517d8e051e08b1c7da4ec84048ca965092c086812271e6",
+   "sha256": "7d72feb5dfaa405381988d7de5140c1df7236fcdf72bfa079b894912f43b9591",
+   "source": "data/results/results_monthly.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "data_status": "final",
+    "delivered_recorded_mwh": "776.500",
+    "energy_payment_usd": "42707.50",
+    "excused_curtailed_mwh_unpaid": "0.000",
+    "meter_correction_mwh": "0.000",
+    "meter_correction_payment_usd": "0.00",
+    "month": "2026-02",
+    "price_usd_per_mwh": "55.00"
+   },
+   "id": "row:data/results/results_monthly.csv#2026-02",
+   "key": "2026-02",
+   "key_column": "month",
+   "salt": "e1703d0122db7af0995811f29d84656ae39d6d68c328bbaecb11ae1aa82e8d03",
+   "sha256": "44694353efa693e84dc23388abc810653821beef005c36ad55110d91a4400529",
+   "source": "data/results/results_monthly.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "data_status": "final",
+    "delivered_recorded_mwh": "1145.463",
+    "energy_payment_usd": "63000.47",
+    "excused_curtailed_mwh_unpaid": "0.000",
+    "meter_correction_mwh": "0.000",
+    "meter_correction_payment_usd": "0.00",
+    "month": "2026-03",
+    "price_usd_per_mwh": "55.00"
+   },
+   "id": "row:data/results/results_monthly.csv#2026-03",
+   "key": "2026-03",
+   "key_column": "month",
+   "salt": "524c2aae98e29ddf4b7667c82d6c6c48a314ea416d0a80bd67928c6e88593fce",
+   "sha256": "f5e4bb0c14951a2989b8ebc844f5c7ed1ad69da84794639408704f8bf9c6a2a3",
+   "source": "data/results/results_monthly.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "data_status": "final",
+    "delivered_recorded_mwh": "1078.690",
+    "energy_payment_usd": "59327.95",
+    "excused_curtailed_mwh_unpaid": "153.152",
+    "meter_correction_mwh": "0.000",
+    "meter_correction_payment_usd": "0.00",
+    "month": "2026-04",
+    "price_usd_per_mwh": "55.00"
+   },
+   "id": "row:data/results/results_monthly.csv#2026-04",
+   "key": "2026-04",
+   "key_column": "month",
+   "salt": "afe33041c8360ae81727ae69c4992d4a1dc6747f49fd1eb367ae1bfd9d3d3ef3",
+   "sha256": "9147399a389462c7f5fdb6425a85387c1a65a5ea706e93adf787f09e9ea6d53e",
+   "source": "data/results/results_monthly.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "data_status": "final",
+    "delivered_recorded_mwh": "1070.411",
+    "energy_payment_usd": "58872.61",
+    "excused_curtailed_mwh_unpaid": "0.000",
+    "meter_correction_mwh": "0.000",
+    "meter_correction_payment_usd": "0.00",
+    "month": "2026-05",
+    "price_usd_per_mwh": "55.00"
+   },
+   "id": "row:data/results/results_monthly.csv#2026-05",
+   "key": "2026-05",
+   "key_column": "month",
+   "salt": "76405e0f9b7453a7d7b53cb2bbab00ba555509cf0f0216906dc3c9a6fd43f617",
+   "sha256": "9d0618790388bf5b549c079252c32082aa6e6ce89a4c55f0955574e779f50a85",
+   "source": "data/results/results_monthly.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "data_status": "final",
+    "delivered_recorded_mwh": "1143.731",
+    "energy_payment_usd": "62905.21",
+    "excused_curtailed_mwh_unpaid": "0.000",
+    "meter_correction_mwh": "0.000",
+    "meter_correction_payment_usd": "0.00",
+    "month": "2026-06",
+    "price_usd_per_mwh": "55.00"
+   },
+   "id": "row:data/results/results_monthly.csv#2026-06",
+   "key": "2026-06",
+   "key_column": "month",
+   "salt": "5068080305edce99c2684815887f2d459fe06d3652258b1a9649d3e05c166d7d",
+   "sha256": "eaeb331b3334e7541b631eecdc1c13245b4d3f55b57863fccd3c5cf63b00e563",
+   "source": "data/results/results_monthly.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "data_status": "final",
+    "delivered_recorded_mwh": "894.540",
+    "energy_payment_usd": "49199.70",
+    "excused_curtailed_mwh_unpaid": "0.000",
+    "meter_correction_mwh": "0.000",
+    "meter_correction_payment_usd": "0.00",
+    "month": "2026-07",
+    "price_usd_per_mwh": "55.00"
+   },
+   "id": "row:data/results/results_monthly.csv#2026-07",
+   "key": "2026-07",
+   "key_column": "month",
+   "salt": "36247bb33eb2d59d19f575007f61613a7d933803b7df31082853ae99714bb06d",
+   "sha256": "97fd682bed0d8dc80858cd2ec7f3e075db7e0df3dc0a65078a3bbe53da37000a",
+   "source": "data/results/results_monthly.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "data_status": "final",
+    "delivered_recorded_mwh": "1119.341",
+    "energy_payment_usd": "61563.76",
+    "excused_curtailed_mwh_unpaid": "0.000",
+    "meter_correction_mwh": "0.000",
+    "meter_correction_payment_usd": "0.00",
+    "month": "2026-08",
+    "price_usd_per_mwh": "55.00"
+   },
+   "id": "row:data/results/results_monthly.csv#2026-08",
+   "key": "2026-08",
+   "key_column": "month",
+   "salt": "f4de512f5ecabf78622359200a12e2fc02c88883b844127a860d097bb2e72329",
+   "sha256": "177305c7197ff90750ed73ad52e954a43e87d382280be20d58c8849359cede83",
+   "source": "data/results/results_monthly.csv",
+   "type": "csv_row"
+  }
+ ],
+ "name": "launch",
+ "previous": null,
+ "recipe": {
+  "content_hash": "SHA-256. type 'file': the file's bytes. Other types: canonical JSON of the content (UTF-8, keys sorted, no spaces: separators ',' and ':', non-ASCII kept as is).",
+  "csv_row": "The row as an object {column name: text exactly as in the file}; key_column identifies the row.",
+  "json_field": "The element of the file's 'fields' list whose 'id' equals key.",
+  "json_without_fields": "The JSON file's top-level object without its 'fields' member.",
+  "leaf_hash": "SHA-256( 0x00 || salt (32 bytes) || SHA-256(id as UTF-8) || content_hash (32 bytes) )",
+  "node_hash": "SHA-256( 0x01 || left (32 bytes) || right (32 bytes) )",
+  "odd_node": "An unpaired last node moves up to the next level unchanged (never duplicated).",
+  "on_chain": "Transaction from the anchoring address to itself; input data = ASCII label followed by the 32-byte root.",
+  "order": "Leaves sorted by id (Unicode code point order); paired left to right, level by level."
+ },
+ "references": {
+  "i5_extraction_record_canonical_sha256": "94e39298c0dfc351b62d2ae790106fad9fd41e03884423069a3f49bce4fed08b",
+  "sma_monitoring_api_build_1_48_swagger_v1_normalised_sha256": "6ac3071bcde7c6e85cfdad72bcbecf690e3fa39821c2e4bb41a8239d2d8a3cda"
+ },
+ "root": "a7f42df5347c87f5a6ccd5fe42e6c693168b0295c0ad2eea8232fc0c48584cf0",
+ "sequence": 1
+}
