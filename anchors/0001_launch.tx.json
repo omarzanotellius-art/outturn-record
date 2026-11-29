@@ -1,0 +1,14 @@
+{
+ "block_number": 54098201,
+ "chain_id": 80002,
+ "explorer_url": "https://amoy.polygonscan.com/tx/0x4011a7af1f3f2c965e1c355d166c29cfd60166a3d6b12f1f9d8104a243df8f9c",
+ "format": "outturn-anchor-tx/1",
+ "from": "0x036927893a7517b3C6c116427075Ed4DC84f4001",
+ "gas_price_wei": 56000000000,
+ "gas_used": 22800,
+ "manifest": "anchors/0001_launch.json",
+ "manifest_sha256": "3850a249cfea38502facfe6cd16b6d97e155808843e4beedd170c2b56c4be067",
+ "root": "a7f42df5347c87f5a6ccd5fe42e6c693168b0295c0ad2eea8232fc0c48584cf0",
+ "timestamp_utc": "2026-11-29T02:55:38Z",
+ "transaction_hash": "0x4011a7af1f3f2c965e1c355d166c29cfd60166a3d6b12f1f9d8104a243df8f9c"
+}
