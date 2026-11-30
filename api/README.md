@@ -1,15 +1,17 @@
 # Larkmoor Solar mock monitoring API
 
 **SMA-compatible format, not SMA's API.** This read-only service follows SMA's published
-Monitoring API specification, Build 1.48 (Apache 2.0). The plant (Larkmoor Solar), its owner,
-its buyer and all data are **fictional and simulated** (Outturn pilot, OnToken). Not investment,
-legal or financial information.
+Monitoring API specification, Build 1.48 (Apache 2.0), and is not affiliated with SMA. The plant
+(Larkmoor Solar), its owner, its buyer and all data are **fictional and simulated** (Outturn, a
+working demonstration by OnToken, LLC). Not investment, legal or financial information.
+
+**Address:** https://outturn-mock-api.onrender.com
 
 - **No sign-in.** Public and read-only; an `Authorization` header is accepted and ignored.
 - **Timestamps are UTC.** The plant's `timezone` is `UTC`; a real Georgia plant would report Eastern time.
 - **Values are as recorded by the revenue meter.** Meter corrections and contract figures are in the published record (`data/`), not in this API.
 - **Units:** `Day` gives average power per hour in W; `Month`, `Year`, `Total` give energy in Wh.
-  `Year` and `Total` are the published monthly record exactly; `Day` and `Month` are built from the hourly files it fingerprints.
+  `Year` and `Total` are the published monthly record exactly; `Day` and `Month` are built from the hourly files in `data/delivered/hourly/`, which are anchored with the record.
 - **Free hosting tier:** after 15 idle minutes the first request can take up to a minute.
 
 ## Implemented (4 of 37)
