@@ -102,15 +102,15 @@ You don't need to trust anyone to check that the record hasn't changed. It takes
 4. **Look it up on the block explorer.** Open the [transaction](https://amoy.polygonscan.com/tx/0x4011a7af1f3f2c965e1c355d166c29cfd60166a3d6b12f1f9d8104a243df8f9c), scroll down to More Details and click "+ Click to show more". *Input Data* starts with the label `OUTTURN-I9-v1` (in hex: `4f55545455524e2d49392d7631`), followed by the master fingerprint `a7f42df5…4cf0`.
 5. **Change one character in any anchored file** and repeat step 2: the check fails.
 
-## Get in touch
+## Connect your own plants
 
-If you hold, buy or finance assets under PPAs and would like to try the extraction on your own contracts, write to us. Access is planned to open to a small number of approved users after a legal review, free during the pilot, with documents processed and discarded, never stored.
+For anyone who holds, buys or finances assets under PPAs: integrate your plants' monitoring data with AI-powered PPA extraction, and get automated reporting of delivered output against the contract, every month. API access is planned to open to a small number of approved users, free during the pilot. Contracts are processed and discarded, never stored.
 
-[I am interested in early access to PPA extraction, no commitments](mailto:support@ontoken.cloud?subject=Outturn%3A%20early%20access%20request&body=Name%3A%0ACompany%3A%0ARole%3A%0AWhat%20agreements%20would%20you%20extract%20%28e.g.%20solar%20PPAs%29%3A%0ARoughly%20how%20many%20a%20month%3A%0AAnything%20else%3A%0A%0AI%20understand%20access%20is%20not%20open%20yet%20and%20requests%20are%20approved%20one%20by%20one.%0A%28Please%20don%27t%20attach%20any%20contracts%20to%20this%20email.%29)
+[Request early access to the Outturn API](mailto:support@ontoken.cloud?subject=Outturn%3A%20API%20early%20access%20request&body=Name%3A%0ACompany%3A%0ARole%3A%0AYour%20plants%20%28how%20many%2C%20roughly%20what%20size%29%3A%0AMonitoring%20system%28s%29%20you%20use%3A%0ARoughly%20how%20many%20PPAs%3A%0AAnything%20else%3A%0A%0AI%20understand%20access%20is%20not%20open%20yet%20and%20requests%20are%20approved%20one%20by%20one.%0A%28Please%20don%27t%20attach%20any%20contracts%20or%20plant%20data%20to%20this%20email.%29)
 
 Or write to support@ontoken.cloud.
 
-OnToken, LLC receives your message and contact details, and handles them under its privacy policy on [ontoken.cloud](https://ontoken.cloud/).
+OnToken, LLC receives your message and contact details, and handles them under its [privacy policy](https://ontoken.cloud/privacy.html).
 
 ## Sources and method
 
