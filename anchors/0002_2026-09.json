@@ -1,0 +1,115 @@
+{
+ "chain": {
+  "anchoring_address": "0x036927893a7517b3C6c116427075Ed4DC84f4001",
+  "chain_id": 80002,
+  "explorer": "https://amoy.polygonscan.com",
+  "label": "OUTTURN-I9-v1",
+  "name": "Polygon Amoy (testnet)"
+ },
+ "created_utc": "2026-12-15T10:50:12Z",
+ "format": "outturn-anchor-manifest/1",
+ "leaves": [
+  {
+   "id": "file:data/delivered/hourly/delivered_2026-09.csv",
+   "salt": "2e4272d1ba3fa2068396e6b47e92d785d2f26b99ccf69efc6a8f0503edff2161",
+   "sha256": "993c45c6b6c9c0788d1feb58b6167af326a265aea3af1e0069fe5fac092fcc50",
+   "source": "data/delivered/hourly/delivered_2026-09.csv",
+   "type": "file"
+  },
+  {
+   "content": {
+    "data_status": "final",
+    "events_applied": "E1",
+    "excused_curtailed_mwh": "0.000",
+    "expected_mwh": "1180.873",
+    "grid_consumption_mwh": "1.754",
+    "grid_feed_in_mwh": "1098.212",
+    "meter_correction_mwh": "0.000",
+    "month": "2026-09",
+    "pv_generation_mwh": "1122.859",
+    "source_sha256": "993c45c6b6c9c0788d1feb58b6167af326a265aea3af1e0069fe5fac092fcc50"
+   },
+   "id": "row:data/delivered/delivered_monthly.csv#2026-09",
+   "key": "2026-09",
+   "key_column": "month",
+   "salt": "eac51d06cb5954e938ac2f3d4915af5fb186f0bb9c5abc771adfd8b6c84612f8",
+   "sha256": "87fa0106314bc05182b0a8071766500c134c65413a2e9f7f58a12bdb17212dba",
+   "source": "data/delivered/delivered_monthly.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "adp_pct": "89.961",
+    "comparison_amount_mwh": "10226.734",
+    "consecutive_years_below": "0",
+    "contract_amount_mwh": "12820.742",
+    "deemed_delivered_mwh": "153.152",
+    "delivered_mwh": "9046.916",
+    "delivered_recorded_mwh": "9046.916",
+    "energy_payment_usd": "497580.40",
+    "excused_curtailed_mwh": "153.152",
+    "force_majeure_mwh": "0.000",
+    "meter_correction_mwh": "0.000",
+    "meter_correction_payment_usd": "0.00",
+    "meter_undercount_uncorrected_mwh": "0.000",
+    "months": "9",
+    "p50_mwh_reference": "12820.742",
+    "p90_mwh_reference": "12085.374",
+    "page_assumptions": "R2a;C-2",
+    "period_share": "0.797671",
+    "status_vs_threshold": "provisional above",
+    "threshold_pct": "85",
+    "year": "2026",
+    "year_status": "provisional"
+   },
+   "id": "row:data/results/results_annual.csv#2026",
+   "key": "2026",
+   "key_column": "year",
+   "salt": "0b541b6b7fabf2344ce75468e607c399d4d6cb6cdbf258d17c6cf823ba19b4c1",
+   "sha256": "575ffce7017d09460ab31723bf15a523945fea8c2eaa5a1f2f54c97143a0f75f",
+   "source": "data/results/results_annual.csv",
+   "type": "csv_row"
+  },
+  {
+   "content": {
+    "data_status": "final",
+    "delivered_recorded_mwh": "1098.212",
+    "energy_payment_usd": "60401.66",
+    "excused_curtailed_mwh_unpaid": "0.000",
+    "meter_correction_mwh": "0.000",
+    "meter_correction_payment_usd": "0.00",
+    "month": "2026-09",
+    "price_usd_per_mwh": "55.00"
+   },
+   "id": "row:data/results/results_monthly.csv#2026-09",
+   "key": "2026-09",
+   "key_column": "month",
+   "salt": "a39c40dd6395913498d83c37454c4a083770ccb96bf9edc89d962b6151c599b4",
+   "sha256": "00f635bb03d82ce35ab275cd0af3bd1028896814c4230447da88080f751a7f8d",
+   "source": "data/results/results_monthly.csv",
+   "type": "csv_row"
+  }
+ ],
+ "name": "2026-09",
+ "previous": {
+  "file": "anchors/0001_launch.json",
+  "root": "a7f42df5347c87f5a6ccd5fe42e6c693168b0295c0ad2eea8232fc0c48584cf0"
+ },
+ "recipe": {
+  "content_hash": "SHA-256. type 'file': the file's bytes. Other types: canonical JSON of the content (UTF-8, keys sorted, no spaces: separators ',' and ':', non-ASCII kept as is).",
+  "csv_row": "The row as an object {column name: text exactly as in the file}; key_column identifies the row.",
+  "json_field": "The element of the file's 'fields' list whose 'id' equals key.",
+  "json_without_fields": "The JSON file's top-level object without its 'fields' member.",
+  "leaf_hash": "SHA-256( 0x00 || salt (32 bytes) || SHA-256(id as UTF-8) || content_hash (32 bytes) )",
+  "node_hash": "SHA-256( 0x01 || left (32 bytes) || right (32 bytes) )",
+  "odd_node": "An unpaired last node moves up to the next level unchanged (never duplicated).",
+  "on_chain": "Transaction from the anchoring address to itself; input data = ASCII label followed by the 32-byte root.",
+  "order": "Leaves sorted by id (Unicode code point order); paired left to right, level by level."
+ },
+ "references": {
+  "i5_extraction_record_canonical_sha256": "94e39298c0dfc351b62d2ae790106fad9fd41e03884423069a3f49bce4fed08b",
+  "sma_monitoring_api_build_1_48_swagger_v1_normalised_sha256": "6ac3071bcde7c6e85cfdad72bcbecf690e3fa39821c2e4bb41a8239d2d8a3cda"
+ },
+ "root": "d91acc2f75b1bb16c979caf12a31b3fe04d765f666270cfb8fea38991bd920e2",
+ "sequence": 2
+}
